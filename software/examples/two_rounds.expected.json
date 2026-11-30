@@ -1,0 +1,36 @@
+{
+  "name": "two_rounds",
+  "description": "Sequential STEP, two REPEAT 3 blocks, final STEP, explicit HALT (8 steps total).",
+  "seed": 424242,
+  "reference_program": [
+    "STEP",
+    {
+      "op": "REPEAT",
+      "count": 3,
+      "body": "STEP"
+    },
+    {
+      "op": "REPEAT",
+      "count": 3,
+      "body": "STEP"
+    },
+    "STEP",
+    "HALT"
+  ],
+  "expected_result": {
+    "seed": 424242,
+    "assessment": 0.608861745878837,
+    "step_count": 8,
+    "halted": true,
+    "outputs": [
+      -1.0192017696760427,
+      -1.0517868691177337,
+      -3.3518045669297654,
+      0.9765769126448314,
+      0.27513979821251,
+      0.5937774844679673,
+      3.084107334264812,
+      -0.41785759329022265
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+[PASS] Test 1: Equivalence & Determinism — 3 examples verified byte-identical across sim.js, Dullsville, and Bostin'; missing-HALT and zero-repeat verified
+[PASS] Test 2: No new behaviour + bad-build control — 6 immutable hashes verified; static + runtime scans clean; bad-build control (4th op BOOST) caught by static scan, runtime validator, and sim.js
+[PASS] Test 3: Honest names — 14 deliverable files scanned clean; 5 positive controls rejected; README line 1 disclaimer verified
+[PASS] Test 4: Provenance — 7 toolchain names + 7 rubric labels verified against data/verbatim_highlights.md
+[PASS] Test 5: Display (rounding, clamping, raw value alongside, equivalence) — 20 boundary/interior cases passed; raw values preserved alongside labels; embedded simulator byte-identical to sim.js
+
+Summary: 5/5 tests passed.

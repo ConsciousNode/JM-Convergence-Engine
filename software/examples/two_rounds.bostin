@@ -1,0 +1,11 @@
+# Example 3: two_rounds (Bostin')
+# Sequential steps and nested repeat blocks (1 + 2*3 + 1 = 8 steps), explicit halt.
+I don't want to prejudice this item
+It's a drink
+I'm going to finish that one 2 {
+  I'm going to finish that one 3 {
+    It's a drink
+  }
+}
+It's a drink
+anyway it's horrible thank you

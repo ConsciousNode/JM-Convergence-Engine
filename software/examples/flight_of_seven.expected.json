@@ -1,0 +1,28 @@
+{
+  "name": "flight_of_seven",
+  "description": "Explicit session start phrase, REPEAT 7, explicit HALT.",
+  "seed": 104729,
+  "reference_program": [
+    {
+      "op": "REPEAT",
+      "count": 7,
+      "body": "STEP"
+    },
+    "HALT"
+  ],
+  "expected_result": {
+    "seed": 104729,
+    "assessment": 1.296519857703544,
+    "step_count": 7,
+    "halted": true,
+    "outputs": [
+      -0.6369633334297413,
+      -1.5653910476666868,
+      2.919060309182254,
+      -0.31296476827131614,
+      2.7747524468681464,
+      4.172003066265003,
+      -0.9855459264295579
+    ]
+  }
+}

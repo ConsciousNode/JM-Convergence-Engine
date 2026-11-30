@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 4 Display — Bostin' &amp; Dullsville</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #efece4;
+      --border: #d6d0c4;
+      --ink: #1f1d1a;
+      --muted: #5a554c;
+      --accent: #2c4a3e;
+      --accent-hover: #1f362d;
+      --danger-bg: #fcebea;
+      --danger-border: #d9827b;
+      --danger-ink: #7a1f1a;
+      --badge-neg3: #7f1d1d;
+      --badge-neg2: #991b1b;
+      --badge-neg1: #9a3412;
+      --badge-zero: #4b5563;
+      --badge-pos1: #3f6212;
+      --badge-pos2: #166534;
+      --badge-pos3: #115e59;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.55rem;
+      letter-spacing: -0.01em;
+    }
+
+    .disclaimer {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .disclaimer strong {
+      color: var(--ink);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      align-items: flex-end;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1 1 130px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    select, input[type="number"], textarea {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 170px;
+      font-family: var(--mono);
+      font-size: 0.86rem;
+      line-height: 1.45;
+      resize: vertical;
+    }
+
+    button {
+      padding: 9px 16px;
+      border: none;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    button:hover {
+      background: var(--accent-hover);
+    }
+
+    .error-box {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: var(--danger-ink);
+      font-family: var(--mono);
+      font-size: 0.86rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .meta-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+
+    .meta-label {
+      font-size: 0.74rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .meta-value {
+      font-family: var(--mono);
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-top: 2px;
+      word-break: break-all;
+    }
+
+    .rule-note {
+      font-size: 0.83rem;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      padding: 8px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+
+    td.num, th.num {
+      text-align: right;
+      font-family: var(--mono);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .score--3 { background: var(--badge-neg3); }
+    .score--2 { background: var(--badge-neg2); }
+    .score--1 { background: var(--badge-neg1); }
+    .score-0  { background: var(--badge-zero); }
+    .score-1  { background: var(--badge-pos1); }
+    .score-2  { background: var(--badge-pos2); }
+    .score-3  { background: var(--badge-pos3); }
+
+    pre {
+      margin: 0;
+      padding: 10px 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+
+    .section-gap {
+      margin-top: 18px;
+    }
+
+    details {
+      margin-top: 12px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>"JM Convergence Engine" (historical name; Phase 2 found it does not converge)</h1>
+      <p class="disclaimer">
+        Every session draws one immutable assessment level and adds independent zero-mean noise on each step.
+      </p>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Program</h2>
+        <div class="controls">
+          <div class="field">
+            <label for="preset-select">Example</label>
+            <select id="preset-select">
+              <option value="single_tasting">single_tasting (seed 20261129)</option>
+              <option value="flight_of_seven" selected>flight_of_seven (seed 104729)</option>
+              <option value="two_rounds">two_rounds (seed 424242)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lang-select">Language</label>
+            <select id="lang-select">
+              <option value="bostin" selected>Bostin'</option>
+              <option value="dullsville">Dullsville</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="seed-input">Seed (uint32)</label>
+            <input id="seed-input" type="number" min="0" max="4294967295" step="1" value="104729">
+          </div>
+          <button id="run-btn" type="button">Run</button>
+        </div>
+
+        <label for="source-input">Source</label>
+        <textarea id="source-input" spellcheck="false"></textarea>
+        <div id="error-box" class="error-box" role="alert"></div>
+
+        <details id="compiled-details">
+          <summary>Compiled Dullsville &amp; Assembled Program</summary>
+          <pre id="compiled-output"></pre>
+        </details>
+      </section>
+
+      <section class="card">
+        <h2>Session Output</h2>
+        <div class="rule-note">
+          <strong>Presentation-only rubric:</strong> each unbounded float reading from <code>sim.js</code>
+          is shown raw alongside its rounded integer (round half toward +&infin;: <code>Math.floor(x + 0.5)</code>,
+          clamped to <code>[-3, +3]</code>) and label. Rounding never feeds back into the machine.
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-item">
+            <div class="meta-label">Seed</div>
+            <div class="meta-value" id="meta-seed">—</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Assessment (immutable)</div>
+            <div class="meta-value" id="meta-assessment">—</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Steps</div>
+            <div class="meta-value" id="meta-steps">—</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Halted</div>
+            <div class="meta-value" id="meta-halted">—</div>
+          </div>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th class="num">Raw Reading</th>
+              <th class="num">Rounded</th>
+              <th>Rubric Label</th>
+            </tr>
+          </thead>
+          <tbody id="readings-body"></tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="card section-gap">
+      <h2>Rubric Reference (Presentation Only)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th class="num">Rounded</th>
+            <th>Label</th>
+            <th>Citation (<code>verbatim_highlights.md</code>)</th>
+          </tr>
+        </thead>
+        <tbody id="rubric-ref-body"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script>
+    'use strict';
+
+    // Exact constants from architecture/params.json (unmodified).
+    const PARAMS = Object.freeze({
+      constants: Object.freeze({
+        mu_a: 0.4300912644922736,
+        sigma_a: 1.0281167933859745,
+        noise_sd: 1.4292487789107169
+      })
+    });
+
+    const NAMES = Object.freeze({
+      sessionStart: "I don't want to prejudice this item",
+      step: "It's a drink",
+      repeat: "I'm going to finish that one",
+      halt: "anyway it's horrible thank you",
+      missingHaltError: "I wouldn't actually recommend that"
+    });
+
+    const RUBRIC = Object.freeze([
+      Object.freeze({ score: -3, label: 'disgusting', line: 57 }),
+      Object.freeze({ score: -2, label: 'horrid', line: 44 }),
+      Object.freeze({ score: -1, label: 'ever so slightly meh', line: 27 }),
+      Object.freeze({ score: 0, label: "it's all right", line: 7 }),
+      Object.freeze({ score: 1, label: 'not bad', line: 29 }),
+      Object.freeze({ score: 2, label: 'excellent', line: 48 }),
+      Object.freeze({ score: 3, label: 'superb', line: 35 })
+    ]);
+
+    const RUBRIC_BY_SCORE = Object.freeze(
+      RUBRIC.reduce((acc, entry) => {
+        acc[entry.score] = entry;
+        return acc;
+      }, {})
+    );
+
+    // Presentation-only rounding rule:
+    // Round half toward +Infinity via Math.floor(x + 0.5), then clamp to [-3, +3].
+    // Example checks: -3.6 -> -3, -0.5 -> 0, 0.5 -> +1, 3.6 -> +3.
+    function roundAndClamp(rawValue) {
+      if (typeof rawValue !== 'number' || !Number.isFinite(rawValue)) {
+        throw new Error('Reading must be a finite number.');
+      }
+      const rounded = Math.floor(rawValue + 0.5);
+      const clamped = Math.max(-3, Math.min(3, rounded));
+      return clamped === 0 ? 0 : clamped;
+    }
+
+    function formatReading(rawValue) {
+      const rounded = roundAndClamp(rawValue);
+      const entry = RUBRIC_BY_SCORE[rounded];
+      const signed = rounded > 0 ? `+${rounded}` : `${rounded}`;
+      return {
+        raw: rawValue,
+        rawText: String(rawValue),
+        rounded,
+        roundedText: signed,
+        label: entry.label,
+        line: entry.line,
+        displayText: `${rawValue} (${signed}: ${entry.label})`
+      };
+    }
+
+    // Exact Mulberry32 + Box-Muller + runProgram semantics from architecture/sim.js.
+    function createRng(seed) {
+      let state = seed >>> 0;
+      return function next() {
+        state = (state + 0x6d2b79f5) >>> 0;
+        let t = Math.imul(state ^ (state >>> 15), 1 | state);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function randNormal(rng) {
+      let u1 = rng();
+      let u2 = rng();
+      while (u1 <= 1e-12) u1 = rng();
+      return Math.sqrt(-2.0 * Math.log(u1)) * Math.cos(2.0 * Math.PI * u2);
+    }
+
+    function runProgram(params, seed, program) {
+      const c = params.constants;
+      const normalizedSeed = seed >>> 0;
+      const rng = createRng(normalizedSeed);
+      const assessment = c.mu_a + c.sigma_a * randNormal(rng);
+      let halted = false;
+      let step_count = 0;
+      const outputs = [];
+
+      function doStep() {
+        if (halted) throw new Error('Cannot execute STEP after HALT.');
+        const reading = assessment + c.noise_sd * randNormal(rng);
+        outputs.push(reading);
+        step_count += 1;
+      }
+
+      for (let pc = 0; pc < program.length; pc++) {
+        const instr = program[pc];
+        const op = typeof instr === 'string' ? instr : instr && instr.op;
+        if (op === 'STEP') {
+          doStep();
+        } else if (op === 'REPEAT') {
+          const count = instr.count;
+          if (!Number.isInteger(count) || count < 0) {
+            throw new Error(`Invalid REPEAT count at pc=${pc}: ${count}`);
+          }
+          const inner = instr.body || 'STEP';
+          if (inner !== 'STEP') {
+            throw new Error(`Unsupported REPEAT body "${inner}" at pc=${pc}; only "STEP" is supported.`);
+          }
+          for (let i = 0; i < count; i++) doStep();
+        } else if (op === 'HALT') {
+          halted = true;
+          break;
+        } else {
+          throw new Error(`Unknown instruction at pc=${pc}: ${JSON.stringify(instr)}`);
+        }
+      }
+
+      if (!halted) {
+        throw new Error(`${NAMES.missingHaltError}: program terminated without "${NAMES.halt}".`);
+      }
+
+      return { seed: normalizedSeed, assessment, step_count, halted, outputs };
+    }
+
+    function assembleDullsville(source) {
+      const lines = source.split(/\r?\n/);
+      const program = [];
+      let sawStart = false;
+      let sawHalt = false;
+
+      for (let i = 0; i < lines.length; i++) {
+        const lineNum = i + 1;
+        const trimmed = lines[i].trim();
+        if (trimmed === '' || trimmed.startsWith('#') || trimmed.startsWith('//')) continue;
+
+        if (trimmed === NAMES.sessionStart) {
+          if (sawStart || program.length > 0) {
+            throw new Error(`Dullsville syntax error on line ${lineNum}: "${NAMES.sessionStart}" may only appear once at the start.`);
+          }
+          sawStart = true;
+          continue;
+        }
+        if (trimmed === NAMES.step) {
+          program.push('STEP');
+          continue;
+        }
+        if (trimmed === NAMES.halt) {
+          program.push('HALT');
+          sawHalt = true;
+          continue;
+        }
+        if (trimmed.startsWith(NAMES.repeat)) {
+          const rest = trimmed.slice(NAMES.repeat.length);
+          if (rest.length === 0 || !/^\s+\d+$/.test(rest)) {
+            throw new Error(`Dullsville syntax error on line ${lineNum}: expected a non-negative integer after "${NAMES.repeat}".`);
+          }
+          program.push({ op: 'REPEAT', count: Number(rest.trim()), body: 'STEP' });
+          continue;
+        }
+        throw new Error(`Dullsville syntax error on line ${lineNum}: unrecognized statement "${trimmed}".`);
+      }
+
+      if (!sawHalt || program.length === 0) {
+        throw new Error(`${NAMES.missingHaltError}: program terminated without "${NAMES.halt}".`);
+      }
+      return program;
+    }
+
+    function compileBostin(source) {
+      const tokens = [];
+      const lines = source.split(/\r?\n/);
+      for (let i = 0; i < lines.length; i++) {
+        const lineNum = i + 1;
+        let rest = lines[i].trim();
+        if (rest === '' || rest.startsWith('#') || rest.startsWith('//')) continue;
+        while (rest.length > 0) {
+          rest = rest.trimStart();
+          if (rest.length === 0 || rest.startsWith('#') || rest.startsWith('//')) break;
+          if (rest[0] === '{') { tokens.push({ type: 'LBRACE', line: lineNum }); rest = rest.slice(1); continue; }
+          if (rest[0] === '}') { tokens.push({ type: 'RBRACE', line: lineNum }); rest = rest.slice(1); continue; }
+          if (rest[0] === ';') { rest = rest.slice(1); continue; }
+          if (rest.startsWith(NAMES.sessionStart)) { tokens.push({ type: 'START', line: lineNum }); rest = rest.slice(NAMES.sessionStart.length); continue; }
+          if (rest.startsWith(NAMES.step)) { tokens.push({ type: 'STEP', line: lineNum }); rest = rest.slice(NAMES.step.length); continue; }
+          if (rest.startsWith(NAMES.halt)) { tokens.push({ type: 'HALT', line: lineNum }); rest = rest.slice(NAMES.halt.length); continue; }
+          if (rest.startsWith(NAMES.repeat)) {
+            const after = rest.slice(NAMES.repeat.length);
+            const m = after.match(/^\s+(\d+)/);
+            if (!m) throw new Error(`Bostin' syntax error on line ${lineNum}: expected integer after "${NAMES.repeat}".`);
+            tokens.push({ type: 'REPEAT', count: Number(m[1]), line: lineNum });
+            rest = after.slice(m[0].length);
+            continue;
+          }
+          throw new Error(`Bostin' syntax error on line ${lineNum}: unexpected token near "${rest}".`);
+        }
+      }
+
+      let pos = 0;
+      let hasStart = false;
+      if (pos < tokens.length && tokens[pos].type === 'START') {
+        hasStart = true;
+        pos += 1;
+      }
+
+      function parseBlock(insideBraces) {
+        const body = [];
+        while (pos < tokens.length) {
+          const tok = tokens[pos];
+          if (tok.type === 'RBRACE') {
+            if (!insideBraces) throw new Error(`Bostin' syntax error on line ${tok.line}: unexpected "}".`);
+            pos += 1;
+            return body;
+          }
+          if (tok.type === 'START') throw new Error(`Bostin' syntax error on line ${tok.line}: "${NAMES.sessionStart}" may only appear once at the start.`);
+          if (tok.type === 'STEP') { body.push({ kind: 'STEP' }); pos += 1; continue; }
+          if (tok.type === 'HALT') { body.push({ kind: 'HALT' }); pos += 1; continue; }
+          if (tok.type === 'REPEAT') {
+            pos += 1;
+            if (pos >= tokens.length || tokens[pos].type !== 'LBRACE') {
+              throw new Error(`Bostin' syntax error on line ${tok.line}: expected "{" after "${NAMES.repeat} ${tok.count}".`);
+            }
+            pos += 1;
+            const inner = parseBlock(true);
+            body.push({ kind: 'REPEAT', count: tok.count, body: inner });
+            continue;
+          }
+          throw new Error(`Bostin' syntax error on line ${tok.line}: unexpected "${tok.type}".`);
+        }
+        if (insideBraces) throw new Error("Bostin' syntax error: unclosed \"{\" block.");
+        return body;
+      }
+
+      function emit(stmts) {
+        const out = [];
+        let halted = false;
+        for (const s of stmts) {
+          if (halted) break;
+          if (s.kind === 'STEP') { out.push(NAMES.step); continue; }
+          if (s.kind === 'HALT') { out.push(NAMES.halt); halted = true; break; }
+          if (s.kind === 'REPEAT') {
+            if (s.count === 0) { out.push(`${NAMES.repeat} 0`); continue; }
+            const allSteps = s.body.length > 0 && s.body.every((n) => n.kind === 'STEP');
+            if (allSteps) { out.push(`${NAMES.repeat} ${s.count * s.body.length}`); continue; }
+            for (let i = 0; i < s.count; i++) {
+              const sub = emit(s.body);
+              for (const l of sub.lines) out.push(l);
+              if (sub.halted) { halted = true; break; }
+            }
+          }
+        }
+        return { lines: out, halted };
+      }
+
+      const statements = parseBlock(false);
+      const emitted = emit(statements);
+      if (!emitted.halted) {
+        throw new Error(`${NAMES.missingHaltError}: program terminated without "${NAMES.halt}".`);
+      }
+      const out = hasStart ? [NAMES.sessionStart, ...emitted.lines] : emitted.lines;
+      return out.join('\n') + '\n';
+    }
+
+    const EXAMPLES = {
+      single_tasting: {
+        seed: 20261129,
+        bostin: "# Example 1: single_tasting (Bostin')\nIt's a drink\nanyway it's horrible thank you\n",
+        dullsville: "# Example 1: single_tasting (Dullsville)\nIt's a drink\nanyway it's horrible thank you\n"
+      },
+      flight_of_seven: {
+        seed: 104729,
+        bostin: "# Example 2: flight_of_seven (Bostin')\nI don't want to prejudice this item\nI'm going to finish that one 7 {\n  It's a drink\n}\nanyway it's horrible thank you\n",
+        dullsville: "# Example 2: flight_of_seven (Dullsville)\nI don't want to prejudice this item\nI'm going to finish that one 7\nanyway it's horrible thank you\n"
+      },
+      two_rounds: {
+        seed: 424242,
+        bostin: "# Example 3: two_rounds (Bostin')\nI don't want to prejudice this item\nIt's a drink\nI'm going to finish that one 2 {\n  I'm going to finish that one 3 {\n    It's a drink\n  }\n}\nIt's a drink\nanyway it's horrible thank you\n",
+        dullsville: "# Example 3: two_rounds (Dullsville)\nI don't want to prejudice this item\nIt's a drink\nI'm going to finish that one 3\nI'm going to finish that one 3\nIt's a drink\nanyway it's horrible thank you\n"
+      }
+    };
+
+    // Expose pure functions for automated testing in Node.
+    if (typeof window !== 'undefined') {
+      window.PHASE4_DISPLAY = {
+        PARAMS,
+        NAMES,
+        RUBRIC,
+        roundAndClamp,
+        formatReading,
+        runProgram,
+        assembleDullsville,
+        compileBostin
+      };
+    }
+
+    function initUi() {
+      if (typeof document === 'undefined') return;
+
+      const presetSelect = document.getElementById('preset-select');
+      const langSelect = document.getElementById('lang-select');
+      const seedInput = document.getElementById('seed-input');
+      const sourceInput = document.getElementById('source-input');
+      const runBtn = document.getElementById('run-btn');
+      const errorBox = document.getElementById('error-box');
+      const compiledOutput = document.getElementById('compiled-output');
+      const metaSeed = document.getElementById('meta-seed');
+      const metaAssessment = document.getElementById('meta-assessment');
+      const metaSteps = document.getElementById('meta-steps');
+      const metaHalted = document.getElementById('meta-halted');
+      const readingsBody = document.getElementById('readings-body');
+      const rubricRefBody = document.getElementById('rubric-ref-body');
+
+      RUBRIC.forEach((entry) => {
+        const tr = document.createElement('tr');
+        const signed = entry.score > 0 ? `+${entry.score}` : `${entry.score}`;
+        tr.innerHTML = `<td class="num">${signed}</td><td><span class="badge score-${entry.score}">${entry.label}</span></td><td>line ${entry.line}</td>`;
+        rubricRefBody.appendChild(tr);
+      });
+
+      function loadSelectedExample() {
+        const ex = EXAMPLES[presetSelect.value];
+        const lang = langSelect.value;
+        seedInput.value = String(ex.seed);
+        sourceInput.value = ex[lang];
+        executeCurrent();
+      }
+
+      function executeCurrent() {
+        errorBox.style.display = 'none';
+        errorBox.textContent = '';
+
+        try {
+          const lang = langSelect.value;
+          const seed = Number(seedInput.value) >>> 0;
+          const src = sourceInput.value;
+          const dullsvilleSrc = lang === 'bostin' ? compileBostin(src) : src;
+          const program = assembleDullsville(dullsvilleSrc);
+          const result = runProgram(PARAMS, seed, program);
+
+          compiledOutput.textContent =
+            (lang === 'bostin' ? `--- Compiled Dullsville ---\n${dullsvilleSrc}\n` : '') +
+            `--- Assembled sim.js Program ---\n${JSON.stringify(program, null, 2)}`;
+
+          metaSeed.textContent = String(result.seed);
+          metaAssessment.textContent = String(result.assessment);
+          metaSteps.textContent = String(result.step_count);
+          metaHalted.textContent = String(result.halted);
+
+          readingsBody.innerHTML = '';
+          result.outputs.forEach((raw, idx) => {
+            const fmt = formatReading(raw);
+            const tr = document.createElement('tr');
+            tr.innerHTML =
+              `<td class="num">${idx + 1}</td>` +
+              `<td class="num">${fmt.rawText}</td>` +
+              `<td class="num">${fmt.roundedText}</td>` +
+              `<td><span class="badge score-${fmt.rounded}">${fmt.label}</span></td>`;
+            readingsBody.appendChild(tr);
+          });
+        } catch (err) {
+          errorBox.textContent = err.message;
+          errorBox.style.display = 'block';
+          readingsBody.innerHTML = '';
+          metaSeed.textContent = '—';
+          metaAssessment.textContent = '—';
+          metaSteps.textContent = '—';
+          metaHalted.textContent = 'false';
+        }
+      }
+
+      presetSelect.addEventListener('change', loadSelectedExample);
+      langSelect.addEventListener('change', loadSelectedExample);
+      runBtn.addEventListener('click', executeCurrent);
+
+      loadSelectedExample();
+    }
+
+    if (typeof document !== 'undefined') {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initUi);
+      } else {
+        initUi();
+      }
+    }
+  </script>
+</body>
+</html>

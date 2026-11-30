@@ -1,0 +1,18 @@
+{
+  "name": "single_tasting",
+  "description": "Single session draw, one STEP, explicit HALT.",
+  "seed": 20261129,
+  "reference_program": [
+    "STEP",
+    "HALT"
+  ],
+  "expected_result": {
+    "seed": 20261129,
+    "assessment": 1.33553611631579,
+    "step_count": 1,
+    "halted": true,
+    "outputs": [
+      0.3125246069202725
+    ]
+  }
+}
