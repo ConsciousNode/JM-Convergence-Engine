@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const sim = require('./architecture/sim.js');
+const sim = require('../architecture/sim.js');
 
 /**
  * Quote-derived names and provenance metadata from PREREGISTRATION-PHASE4.md.
@@ -156,7 +156,7 @@ if (require.main === module) {
   let inputFile = null;
   let shouldRun = false;
   let seed = 20261129;
-  let paramsPath = path.join(__dirname, 'architecture', 'params.json');
+  let paramsPath = path.join(__dirname, '..', 'architecture', 'params.json');
 
   for (let i = 0; i < args.length; i++) {
     if (args[i] === '--run') {

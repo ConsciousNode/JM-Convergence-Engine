@@ -71,3 +71,7 @@ node bostin.js examples/two_rounds.bostin --run --seed 424242
 ### Open the display page
 
 Open `display.html` directly in any browser (single self-contained file, zero dependencies).
+
+### Post-delivery note (2026-11-30)
+
+As delivered, the scripts expected `architecture/`, `data/` and the Phase 2/4 documents inside `software/`. In this repo they live one level up, so `require` and file paths in `dullsville.js`, `bostin.js` and `test.js` were changed to point at the repo root. No behaviour changed: same six immutable hashes, same outputs, and `node test.js` passes 5/5 from a fresh clone.

@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const sim = require('./architecture/sim.js');
+const sim = require('../architecture/sim.js');
 const dullsville = require('./dullsville.js');
 
 const { NAMES } = dullsville;
@@ -268,7 +268,7 @@ if (require.main === module) {
   let shouldAssemble = false;
   let shouldRun = false;
   let seed = 20261129;
-  let paramsPath = path.join(__dirname, 'architecture', 'params.json');
+  let paramsPath = path.join(__dirname, '..', 'architecture', 'params.json');
 
   for (let i = 0; i < args.length; i++) {
     if (args[i] === '--assemble') {

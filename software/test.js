@@ -6,13 +6,14 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 
-const sim = require('./architecture/sim.js');
+const sim = require('../architecture/sim.js');
 const dullsville = require('./dullsville.js');
 const bostin = require('./bostin.js');
 
+const REPO_ROOT = path.join(__dirname, '..');
 const ROOT = __dirname;
-const PARAMS_PATH = path.join(ROOT, 'architecture', 'params.json');
-const VERBATIM_PATH = path.join(ROOT, 'data', 'verbatim_highlights.md');
+const PARAMS_PATH = path.join(REPO_ROOT, 'architecture', 'params.json');
+const VERBATIM_PATH = path.join(REPO_ROOT, 'data', 'verbatim_highlights.md');
 const EXAMPLES_DIR = path.join(ROOT, 'examples');
 const DISPLAY_PATH = path.join(ROOT, 'display.html');
 
@@ -228,7 +229,7 @@ results.push(
   runTest('Test 2: No new behaviour + bad-build control', () => {
     // 2a. Verify immutable Phase 3/data files are unmodified.
     for (const [relPath, expectedHash] of Object.entries(EXPECTED_IMMUTABLE_SHA256)) {
-      const actualHash = sha256File(path.join(ROOT, relPath));
+      const actualHash = sha256File(path.join(REPO_ROOT, relPath));
       assert.strictEqual(actualHash, expectedHash, `Immutable file modified: ${relPath}`);
     }
 
@@ -269,7 +270,7 @@ results.push(
     // validateEmittedProgram AND unmodified sim.runProgram reject its output.
     const badModule = { exports: {} };
     const badSandbox = {
-      require: (id) => (id === './architecture/sim.js' ? sim : require(id)),
+      require: (id) => (id === '../architecture/sim.js' ? sim : require(id)),
       module: badModule,
       exports: badModule.exports,
       __dirname: ROOT,
