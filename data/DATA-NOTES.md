@@ -46,4 +46,4 @@ What this means for Phase 2:
 
 ## Still to do before Phase 2
 
-- [ ] Kham spot-checks a few timestamps against the videos.
+- [x] Kham spot-checked several timestamps against the videos (2026-11-29): passed.
