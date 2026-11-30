@@ -1,0 +1,2749 @@
+{
+  "videos": [
+    {
+      "title": "We made James May drink every Buzzball",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=XhsCeqzyPVE",
+      "date": "2026-11-25",
+      "runtime_seconds": 1563,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 116,
+          "quote": "ah oh god why didn't you tell me they were really sugary",
+          "verbatim": true,
+          "item": "BuzzBallz Passion Fruit Martini",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 133,
+          "quote": "that tastes like really low cost cinema pick and mix i know I've said that about other things but it does uh mixed with candy floss",
+          "verbatim": true,
+          "item": "BuzzBallz Passion Fruit Martini",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 176,
+          "quote": "yes that's it it tastes like a really bad in-car air freshener not that I've ever eaten one of those either",
+          "verbatim": true,
+          "item": "BuzzBallz Passion Fruit Martini",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 314,
+          "quote": "I've never actually drunk lavatory cleaner but and it's not just the kind",
+          "verbatim": true,
+          "item": "BuzzBallz Berry Cherry Limeade",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 355,
+          "quote": "viewers over 15 it's not nice",
+          "verbatim": true,
+          "item": "BuzzBallz Berry Cherry Limeade",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 360,
+          "quote": "uh well they're both very low but I would going from my right to my left I would put that one slightly ahead but really it's a bit academic",
+          "verbatim": true,
+          "item": "BuzzBallz Berry Cherry Limeade",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 423,
+          "quote": "that one's not too terrible that tastes like homemade lemonade unsurprisingly or limeade or lemon and limeade but you know non-fizzy",
+          "verbatim": true,
+          "item": "BuzzBallz Lime 'Rita",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 443,
+          "quote": "american lemonade or homemade lemonade in in the UK uh with some vodka in and that's I mean I don't particularly want it but it's it's all right",
+          "verbatim": true,
+          "item": "BuzzBallz Lime 'Rita",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 458,
+          "quote": "no it tastes like It tastes like lemonade it's quite tart",
+          "verbatim": true,
+          "item": "BuzzBallz Lime 'Rita",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 518,
+          "quote": "do you not you see I think I think that one's a clear winner so far i mean it's it's out of sight",
+          "verbatim": true,
+          "item": "BuzzBallz Lime 'Rita",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 600,
+          "quote": "It's harder than it looks it is but that one's not too bad oh it has got ah it's got a actually it's got does have a little bit of a chili finish",
+          "verbatim": true,
+          "item": "BuzzBallz Chili Mango",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 617,
+          "quote": "i like buzz balls",
+          "verbatim": true,
+          "item": "BuzzBallz Chili Mango",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 622,
+          "quote": "that's it cuz it it tastes of That's quite clever it does taste of mango a mango isn't like a really sweet fruit is it it's it's sort of um it's sort of it's a it's it's fruity but slightly vegetital as well but then you've got but then the chili comes through and you can just feel a very slight little tingle in the back of your throat and it's I don't I wouldn't go to the pub thinking I can't wait to get to the pub and have a chili mango vodka cocktail but it's all right",
+          "verbatim": true,
+          "item": "BuzzBallz Chili Mango",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 693,
+          "quote": "i don't think that one is so sweet but I'm going to put it in first place",
+          "verbatim": true,
+          "item": "BuzzBallz Chili Mango",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 771,
+          "quote": "oh it's it's very very coconuty it tastes of the coconut the coconut you get in a Bounty bar",
+          "verbatim": true,
+          "item": "BuzzBallz Lotta Colada",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 798,
+          "quote": "um I'm going to have another swig and make a decision it is quite Malibu",
+          "verbatim": true,
+          "item": "BuzzBallz Lotta Colada",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 955,
+          "quote": "it doesn't taste alcoholic which is possibly dangerous",
+          "verbatim": true,
+          "item": "BuzzBallz Strawberry 'Rita",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1051,
+          "quote": "yes that's it that's it that's what I Exactly right powerade well done",
+          "verbatim": true,
+          "item": "BuzzBallz Strawberry 'Rita",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1064,
+          "quote": "but that is I think for me the most drinkable i would put it it's either second or I'm going to put it third",
+          "verbatim": true,
+          "item": "BuzzBallz Strawberry 'Rita",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1148,
+          "quote": "oh god yes oh yes it does taste like a a thin Bailey's with what is it rum vodka but it doesn't actually taste alcoholic that's the weird thing",
+          "verbatim": true,
+          "item": "BuzzBallz Choc Tease",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1184,
+          "quote": "that to me maybe it's because I'm a novice that to me doesn't taste of an alcoholic drink",
+          "verbatim": true,
+          "item": "BuzzBallz Choc Tease",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1211,
+          "quote": "this does taste it tastes creamy which is sort of indulgent and nice",
+          "verbatim": true,
+          "item": "BuzzBallz Choc Tease",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1295,
+          "quote": "chili mango I quite liked but now I'm not so sure",
+          "verbatim": true,
+          "item": "BuzzBallz Chili Mango",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1307,
+          "quote": "no um limeita tastes of holidays limeita tastes of holidays and deserves to be just slightly above chili mango",
+          "verbatim": true,
+          "item": "BuzzBallz Lime 'Rita",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1318,
+          "quote": "I definitely didn't like that one cuz it was too sugary",
+          "verbatim": true,
+          "item": "BuzzBallz Passion Fruit Martini",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1355,
+          "quote": "they're very sticky they're incredibly sticky which means they're sugary doesn't it",
+          "verbatim": true,
+          "item": "BuzzBallz Choc Tease",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1468,
+          "quote": "no not quite you see how you could get completely smashed on these in like an hour yeah it's bloody brilliant",
+          "verbatim": true,
+          "item": "BuzzBallz Choc Tease",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May savagely ranks UK crisps",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=nWHQpy_dW_4",
+      "date": "2026-11-04",
+      "runtime_seconds": 1292,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 68,
+          "quote": "pretty boring really and I'm going to put that in ever so slightly me",
+          "verbatim": true,
+          "item": "Walkers Ready Salted",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 112,
+          "quote": "I don't actually taste of beef they taste of burnt toast but I quite like burnt toast uh I'm going to put those in Boston better than the packaging would suggest",
+          "verbatim": true,
+          "item": "Space Raiders Beef Flavour",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 156,
+          "quote": "i'm unconvinced they're not quite fail Comet epic so they're going in ever so slightly meh",
+          "verbatim": true,
+          "item": "Bugles Southern Style BBQ",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 207,
+          "quote": "i'm not mad on them but they're h actually no i don't like them they're going in fail epic",
+          "verbatim": true,
+          "item": "Walkers MAX Punchy Paprika",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 234,
+          "quote": "they're not bad actually that tastes nice with a little a little sliver of spam on it or hot dog sausage or something",
+          "verbatim": true,
+          "item": "Pringles Sour Cream & Onion",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 249,
+          "quote": "I quite like those they can go in Boston",
+          "verbatim": true,
+          "item": "Pringles Sour Cream & Onion",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 303,
+          "quote": "honestly I've had a banana that tastes more like a prawn than that does",
+          "verbatim": true,
+          "item": "Skips Prawn Cocktail",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 317,
+          "quote": "they sort of feel a bit like a waste of jaw energy i'm not I'm sorry Eve i'm not convinced they're going in Dossville comma a bit",
+          "verbatim": true,
+          "item": "Skips Prawn Cocktail",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 361,
+          "quote": "well I have to say those are a lot better than I was expecting they don't actually taste really hot they taste they genuinely taste like they've been dipped in a decent salsa so I think for the first time in this tier listing of crisp snacks Doritos Flamin' Hot are moving up into Absolutely Mint in it",
+          "verbatim": true,
+          "item": "Doritos Flamin' Hot",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 431,
+          "quote": "it doesn't really taste like any food I'm familiar with monster Munch Sweet and Spicy are going in uh actually they're going in fail epic",
+          "verbatim": true,
+          "item": "Monster Munch Sweet & Spicy",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 482,
+          "quote": "yes quavers superb",
+          "verbatim": true,
+          "item": "Quavers Cheese",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 512,
+          "quote": "strangely superior to ready salted crisps so I think French fries can go for the first time in chipper because they're chips you see",
+          "verbatim": true,
+          "item": "Walkers French Fries Ready Salted",
+          "drinks_consumed_so_far": 10,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 564,
+          "quote": "I haven't really tasted cheese it tastes of They're very puffy and they taste of dust they're pretty horrible actually i'm going to put them in fail epic",
+          "verbatim": true,
+          "item": "Walkers Baked Wotsits Really Cheesy",
+          "drinks_consumed_so_far": 11,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 607,
+          "quote": "mccoy's ready salted like skips can go in dullsville comma a bit slightly above ready salted regular crisps which are just the dullst thing known to man and almost as dull as celery",
+          "verbatim": true,
+          "item": "McCoy's Ridge Cut Ready Salted",
+          "drinks_consumed_so_far": 12,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 616,
+          "quote": "rich cut salt and the vinegar actually pretty nice they can go in absolutely mint in it",
+          "verbatim": true,
+          "item": "McCoy's Ridge Cut Salt & Malt Vinegar",
+          "drinks_consumed_so_far": 13,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 638,
+          "quote": "They do taste of cheddar and onion it's a very pungent onion but actually pretty good great with a pint of the spanner um I'm going to put McCoy's ridge cut cheddar and onion in absolutely mint in it",
+          "verbatim": true,
+          "item": "McCoy's Ridge Cut Cheddar & Onion",
+          "drinks_consumed_so_far": 14,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 694,
+          "quote": "that's been about as close to moder and that was made in Bristol i don't think they're very good i'm sorry Lucy they're going in ever so slightly meh",
+          "verbatim": true,
+          "item": "Kettle Chips Sea Salt & Balsamic Vinegar of Modena",
+          "drinks_consumed_so_far": 15,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 755,
+          "quote": "well they actually taste quite nice",
+          "verbatim": true,
+          "item": "Pom-Bear Original",
+          "drinks_consumed_so_far": 16,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 763,
+          "quote": "well they get boring quite quickly but they can go in Boston",
+          "verbatim": true,
+          "item": "Pom-Bear Original",
+          "drinks_consumed_so_far": 16,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 794,
+          "quote": "no I don't i think they are horrid they taste like you know if you had a Chinese a Chinese something in oyster sauce that tastes like I mean oyster sauce is lovely let's not let there not to be any confusion about that oyster sauce is terrific but that tastes like a bit of cold oyster sauce left on the dish or in the tray that you scoop up when you get up in the morning you think \"Oh I wonder what's that what that's like.\" And you put it in your mouth and you regret it and that's what that makes me think of and they are disgusting and they are going in fail epic",
+          "verbatim": true,
+          "item": "Monster Munch Roast Beef",
+          "drinks_consumed_so_far": 17,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 848,
+          "quote": "they They just really taste of cumin and I think cumin is overdone i don't really like those those are going in fail epic",
+          "verbatim": true,
+          "item": "Nik Naks Nice 'N' Spicy",
+          "drinks_consumed_so_far": 18,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 886,
+          "quote": "they can go in absolutely mint in it yes proper salt and minion crisp like you used to have after you've been to the swimming baths",
+          "verbatim": true,
+          "item": "Walkers Salt & Vinegar",
+          "drinks_consumed_so_far": 19,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 928,
+          "quote": "i'm not getting the elegant flourish of complex fragrant herbs in a gentle heat no they're going in dulls will come a bit",
+          "verbatim": true,
+          "item": "Walkers Sensations Thai Sweet Chilli",
+          "drinks_consumed_so_far": 20,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 937,
+          "quote": "you made this pretty strong didn't you It's giving me a slight buzz it's excellent",
+          "verbatim": true,
+          "item": "Gin and tonic (palate cleanser)",
+          "drinks_consumed_so_far": 21,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 968,
+          "quote": "m m",
+          "verbatim": true,
+          "item": "Walkers Cheese & Onion",
+          "drinks_consumed_so_far": 22,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 979,
+          "quote": "cheese and onion crisps used to taste different in the olden days they were actually more oniony now they're more cheesy but they're still excellent i don't have these very often but I think they're a proper treat",
+          "verbatim": true,
+          "item": "Walkers Cheese & Onion",
+          "drinks_consumed_so_far": 22,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 1000,
+          "quote": "crisps are great aren't they Walker's gloriously cheese and onion crisps are going in superb",
+          "verbatim": true,
+          "item": "Walkers Cheese & Onion",
+          "drinks_consumed_so_far": 22,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 1026,
+          "quote": "the flavor disappears almost immediately they're going in ever so slightly meh",
+          "verbatim": true,
+          "item": "Monster Munch Pickled Onion",
+          "drinks_consumed_so_far": 23,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 1070,
+          "quote": "Not bad i always think smoky bacon flavored crisps and snacks actually taste slightly fishy i'm going to put those in chipper they're sort of middling",
+          "verbatim": true,
+          "item": "Frazzles Crispy Bacon",
+          "drinks_consumed_so_far": 24,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1089,
+          "quote": "they're incipid they got sharp corners they're unambitious dellsville a bit",
+          "verbatim": true,
+          "item": "Walkers Squares Salt & Vinegar",
+          "drinks_consumed_so_far": 25,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1158,
+          "quote": "superb and I really feel there should be a super tier tropospheric",
+          "verbatim": true,
+          "item": "Hula Hoops Beef",
+          "drinks_consumed_so_far": 26,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1192,
+          "quote": "oh no that's wrong that's just wrong oh no no no no kp that's wrong wrong",
+          "verbatim": true,
+          "item": "Hula Hoops Flavarings",
+          "drinks_consumed_so_far": 27,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1223,
+          "quote": "they're going in epic fail",
+          "verbatim": true,
+          "item": "Hula Hoops Flavarings",
+          "drinks_consumed_so_far": 27,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1258,
+          "quote": "disgusting",
+          "verbatim": true,
+          "item": "Hula Hoops Flavarings",
+          "drinks_consumed_so_far": 27,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "Can James May make the best fish finger sandwich in the world?",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=g0oNWljzVGA",
+      "date": "2026-10-07",
+      "runtime_seconds": 824,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 750,
+          "quote": "I think I might prefer yours",
+          "verbatim": true,
+          "item": "Lucy's fish finger sandwich (air-fried breaded cod fish fingers, white bread, butter, tomato ketchup, salt and vinegar crisps)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 758,
+          "quote": "it is pretty good It is good But you're right My fish finger technique is superior even though it's not the one recommended on the box But I do think Tommy ketchup goes well with fish fingers and the crisps is it's not something that would ever have occurred to me",
+          "verbatim": true,
+          "item": "Lucy's fish finger sandwich (air-fried breaded cod fish fingers, white bread, butter, tomato ketchup, salt and vinegar crisps)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries American Spam & beans",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=kgwaOEg0Uqo",
+      "date": "2026-07-29",
+      "runtime_seconds": 1338,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 1093,
+          "quote": "bloody hell that's pretty good the heat in your throat after a sort of a few seconds",
+          "verbatim": true,
+          "item": "American-style baked Spam and beans with Old Bay seasoning",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1127,
+          "quote": "i think it might be better than mine",
+          "verbatim": true,
+          "item": "American-style baked Spam and beans with Old Bay seasoning",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1156,
+          "quote": "Well spam and beans isn't one of them because the Yanks do it better this is really I mean this this tastes almost French it's so sophisticated",
+          "verbatim": true,
+          "item": "American-style baked Spam and beans with Old Bay seasoning",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1239,
+          "quote": "this reminds me of something it isn't curry powder it's not",
+          "verbatim": true,
+          "item": "American-style baked Spam and beans with Old Bay seasoning",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1247,
+          "quote": "There's kind of tastes like um noodle seasoning a little bit",
+          "verbatim": true,
+          "item": "American-style baked Spam and beans with Old Bay seasoning",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 1267,
+          "quote": "i think it's the um it's the celery that we're getting cuz celery powder is in everything in America",
+          "verbatim": true,
+          "item": "American-style baked Spam and beans with Old Bay seasoning",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May rates his favourite British drinks",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=NjRYajWI6RI",
+      "date": "2026-07-22",
+      "runtime_seconds": 954,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 211,
+          "quote": "absolutely fabulous i mean it is a fabulous nononsense drink",
+          "verbatim": true,
+          "item": "Robinsons Orange Squash",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 264,
+          "quote": "oh it is just divine lemon squash",
+          "verbatim": true,
+          "item": "Robinsons Lemon Squash",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 298,
+          "quote": "oh my god that's good that's so good and unlike air conditioning it doesn't make a terrible racket oh god I love that",
+          "verbatim": true,
+          "item": "Rose's Lime Juice Cordial",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 333,
+          "quote": "it's just black currants without the bother of having to chew them",
+          "verbatim": true,
+          "item": "Ribena Blackcurrant Squash",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 340,
+          "quote": "i love Ryina",
+          "verbatim": true,
+          "item": "Ribena Blackcurrant Squash",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 374,
+          "quote": "oh wow that's epic",
+          "verbatim": true,
+          "item": "Robinsons Fruit & Barley Pink Grapefruit",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 380,
+          "quote": "because it's so nice that's going to have to move into first place with all the other squashes",
+          "verbatim": true,
+          "item": "Robinsons Fruit & Barley Pink Grapefruit",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 402,
+          "quote": "it's nice but it's not quite as nice as our first place strings i'm afraid it moves into second place",
+          "verbatim": true,
+          "item": "Rich Blackberry and Blueberry Squash",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 432,
+          "quote": "m oh wow even though they're not there that is so convincing you can taste the pips first place",
+          "verbatim": true,
+          "item": "Robinsons Summer Fruits Squash",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 488,
+          "quote": "I'm wrong though because it's absolutely superb superb it tastes of sunshine and the garden and the park tremendous fruit creation first place",
+          "verbatim": true,
+          "item": "Juicy Peach and Raspberry Squash",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 525,
+          "quote": "it's pretty good though it's like riena but tastes of strawberries",
+          "verbatim": true,
+          "item": "Strawberry Ribena",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 588,
+          "quote": "just unspeakably tremendous tastes of the war poets",
+          "verbatim": true,
+          "item": "Elderflower Cordial",
+          "drinks_consumed_so_far": 10,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 619,
+          "quote": "wow lemon and raspberry really work together who'd have thunk it",
+          "verbatim": true,
+          "item": "Zingy Lemon and Raspberry Squash",
+          "drinks_consumed_so_far": 11,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 632,
+          "quote": "it's very good it's very strong you don't need much of that in the glass",
+          "verbatim": true,
+          "item": "Zingy Lemon and Raspberry Squash",
+          "drinks_consumed_so_far": 11,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 694,
+          "quote": "wow actually it works quite well Lucy Brown because pineapple is a is a sweeter smoother taste than orange which is quite you know isn't it so they complement each other rather well",
+          "verbatim": true,
+          "item": "Orange and Pineapple Double Strength Squash",
+          "drinks_consumed_so_far": 12,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 742,
+          "quote": "tastes pretty similar though maybe just a touch more sugary than Riyena but otherwise it's a black currant drink and it tastes of black currant and I really like it",
+          "verbatim": true,
+          "item": "Robinsons Blackcurrant Squash",
+          "drinks_consumed_so_far": 13,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 765,
+          "quote": "oh yeah apple and pear is very light it's very light and it flies away oh no that's so good",
+          "verbatim": true,
+          "item": "Apple and Pear Squash",
+          "drinks_consumed_so_far": 14,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 825,
+          "quote": "oo nice passion fruit and mango very exotic",
+          "verbatim": true,
+          "item": "Robinsons Mini Passion Fruit and Mango (diluted)",
+          "drinks_consumed_so_far": 15,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 845,
+          "quote": "oh jeez",
+          "verbatim": true,
+          "item": "Robinsons Mini Passion Fruit and Mango (undiluted concentrate)",
+          "drinks_consumed_so_far": 16,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 869,
+          "quote": "and don't don't have it like that that's deconstructed squash putting the squash in your face and then the water",
+          "verbatim": true,
+          "item": "Robinsons Mini Passion Fruit and Mango (undiluted concentrate)",
+          "drinks_consumed_so_far": 16,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 881,
+          "quote": "and it's delicious it's passion fruit and mango",
+          "verbatim": true,
+          "item": "Robinsons Mini Passion Fruit and Mango (diluted)",
+          "drinks_consumed_so_far": 16,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May rates energy drinks",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=jF3MhrLfcvM",
+      "date": "2026-06-17",
+      "runtime_seconds": 904,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 149,
+          "quote": "Yeah it tastes of very cheap strawberry flavored sweets Strawberry and black currant It's a drink",
+          "verbatim": true,
+          "item": "Alani Nu Cosmic Stardust",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 191,
+          "quote": "sort of generic horribleness",
+          "verbatim": true,
+          "item": "Bloom Sparkling Energy",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 258,
+          "quote": "Ah but actually tastes largely like slightly glutenous lemonade So that's currently in first place",
+          "verbatim": true,
+          "item": "Bum Energy",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 300,
+          "quote": "It's not too fizzy and the passion fruit is actually quite a nice flavor which I like So I'm actually putting unwell in first place",
+          "verbatim": true,
+          "item": "Unwell Energy (passion fruit)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 348,
+          "quote": "Marginally behind what was that one passion fruit wasn't it",
+          "verbatim": true,
+          "item": "Monster Energy Ultra Vice Guava",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 391,
+          "quote": "It's quite sweet and sticky but it's very lemonadies Oh moves into first place",
+          "verbatim": true,
+          "item": "Rise/Ryse Protein Prebiotic Energy Drink",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 450,
+          "quote": "Oh god that's",
+          "verbatim": true,
+          "item": "C4 Performance Energy / Smart Energy",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 503,
+          "quote": "It's moving into first place because I actually quite like the flavor",
+          "verbatim": true,
+          "item": "Starbucks Tripleshot Energy",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 568,
+          "quote": "Full marks for consistency from Red Bull though because it also tastes disgusting",
+          "verbatim": true,
+          "item": "Red Bull The Iced Edition Sugarfree",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 578,
+          "quote": "that is That is truly horrid",
+          "verbatim": true,
+          "item": "Red Bull The Iced Edition Sugarfree",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 634,
+          "quote": "actually doesn't taste half as horrible as it smells which is not the same as saying it tastes nice but it actually isn't quite so bad",
+          "verbatim": true,
+          "item": "Gorgie Protein Energy Drink",
+          "drinks_consumed_so_far": 10,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 685,
+          "quote": "That's weird because it tastes very very sugary slightly grapey very fizzy very sweet but with an undercurrent of seafood sort of oysters",
+          "verbatim": true,
+          "item": "Ghost Energy Welch's Grape",
+          "drinks_consumed_so_far": 11,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 717,
+          "quote": "I mean that is just just tastes like fresh rain",
+          "verbatim": true,
+          "item": "James Gin London Drizzle (palate cleanser)",
+          "drinks_consumed_so_far": 12,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 753,
+          "quote": "That does taste like old school lemonade of the salt that your grandmother made in the kitchen Um so not fizzy but lemony",
+          "verbatim": true,
+          "item": "Celsius Live Fit Fizz-Free Blue Razz Lemonade",
+          "drinks_consumed_so_far": 13,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 768,
+          "quote": "That is actually quite nice",
+          "verbatim": true,
+          "item": "Celsius Live Fit Fizz-Free Blue Razz Lemonade",
+          "drinks_consumed_so_far": 13,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 779,
+          "quote": "Yeah it's all right Actually",
+          "verbatim": true,
+          "item": "Celsius Live Fit Fizz-Free Blue Razz Lemonade",
+          "drinks_consumed_so_far": 13,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 799,
+          "quote": "it has a slightly minty quality to it",
+          "verbatim": true,
+          "item": "Benny energy drink (auto-caption name)",
+          "drinks_consumed_so_far": 14,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 814,
+          "quote": "Oh it Oh it's like um tastes like Wrigley spearmint gum",
+          "verbatim": true,
+          "item": "Benny energy drink (auto-caption name)",
+          "drinks_consumed_so_far": 14,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May rates food replacement drinks",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=pZhhk0OzCnM",
+      "date": "2026-05-13",
+      "runtime_seconds": 887,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 151,
+          "quote": "that tastes like It tastes slightly chalky but it's either like a a very runny chocolate ice cream coffee ice cream chocolate what is this chocolate ice cream or a very thick cold cup of hot chocolate if that makes sense",
+          "verbatim": true,
+          "item": "Huel Ready-to-Drink Chocolate",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 164,
+          "quote": "and it's um it's quite nice it's not as nice as egg and chips",
+          "verbatim": true,
+          "item": "Huel Ready-to-Drink Chocolate",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 282,
+          "quote": "there are two bananas in the world there is the taste of a banana and there's a taste of banana flavoring and this is definitely banana flavoring as if it's been filtered through a supermarket bag for life",
+          "verbatim": true,
+          "item": "yfood Happy Banana",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 300,
+          "quote": "i mean not unpleasant though quite uh quite childish banana flavor",
+          "verbatim": true,
+          "item": "yfood Happy Banana",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 412,
+          "quote": "that taste of strawberry with potato it's a bit weird it's not It's not offensive but it's not a shepherd's pie",
+          "verbatim": true,
+          "item": "SlimFast Ready-to-Drink Strawberry",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 503,
+          "quote": "and tastes like something you'd normally take for diarrhea",
+          "verbatim": true,
+          "item": "BOL Blueberry Power Shake",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 622,
+          "quote": "criy you know those um supposedly healthy cereal bars you get that you take on big hikes and big bike rides and things it tastes like one of those but with brick dust in it",
+          "verbatim": true,
+          "item": "EXALT Complete Nutrition Madagascan Vanilla",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 642,
+          "quote": "i mean again not not unpleasant but it's not a chicken taboon is it",
+          "verbatim": true,
+          "item": "EXALT Complete Nutrition Madagascan Vanilla",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries WEIRD American soft drinks",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=eWWbR-Ur8YE",
+      "date": "2025-11-12",
+      "runtime_seconds": 881,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 137,
+          "quote": "anyway it's horrible thank you",
+          "verbatim": true,
+          "item": "Mountain Dew Baja Blast",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 225,
+          "quote": "yeah that's um hideous",
+          "verbatim": true,
+          "item": "Prime Hydration Blue Raspberry",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 283,
+          "quote": "good God in heaven",
+          "verbatim": true,
+          "item": "Unwell Kiwi Pineapple",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 371,
+          "quote": "god that's what it tastes like it tastes like fizzy pork fat like crackling",
+          "verbatim": true,
+          "item": "Fanta Chucky's Punch",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 384,
+          "quote": "that was unbelievably horrible",
+          "verbatim": true,
+          "item": "Fanta Chucky's Punch",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 449,
+          "quote": "disgusting",
+          "verbatim": true,
+          "item": "Olipop Banana Cream",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 452,
+          "quote": "oh does that it tastes oil",
+          "verbatim": true,
+          "item": "Olipop Banana Cream",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 461,
+          "quote": "that one really sort of coats the inside of your mouth",
+          "verbatim": true,
+          "item": "Olipop Banana Cream",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 528,
+          "quote": "oh fuck off not you personally",
+          "verbatim": true,
+          "item": "A&W Root Beer",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 607,
+          "quote": "tastes a bit like a carrier bag",
+          "verbatim": true,
+          "item": "Sprite Chill Cherry Lime",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 711,
+          "quote": "well it's not fizzy it's It's an unusual taste",
+          "verbatim": true,
+          "item": "Gatorade Thirst Quencher Midnight Ice",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 729,
+          "quote": "What the hell is that",
+          "verbatim": true,
+          "item": "Gatorade Thirst Quencher Midnight Ice",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 785,
+          "quote": "it's very watered down",
+          "verbatim": true,
+          "item": "Gatorade Thirst Quencher Midnight Ice",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 796,
+          "quote": "it tastes like you know those things you get in powdered form from the chemist that you mix with water and then you drink when you've got a shocking hangover electrolytes are they i believe it sort of tastes like one of those",
+          "verbatim": true,
+          "item": "Gatorade Thirst Quencher Midnight Ice",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 808,
+          "quote": "it tastes like something you have to drink rather than something that you want to drink and as a result it's foul",
+          "verbatim": true,
+          "item": "Gatorade Thirst Quencher Midnight Ice",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 831,
+          "quote": "they're all equally terrible",
+          "verbatim": true,
+          "item": "All 8 American soft drinks tested",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 852,
+          "quote": "horrid horrid horrid horrid horrid horrid horrid horrid.",
+          "verbatim": true,
+          "item": "All 8 American soft drinks tested",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries the ultimate Texas BBQ",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=vZO_bJZ0bas",
+      "date": "2025-10-22",
+      "runtime_seconds": 885,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 361,
+          "quote": "That's good",
+          "verbatim": true,
+          "item": "Franklin Barbecue potato salad",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 393,
+          "quote": "That is ever so tasty",
+          "verbatim": true,
+          "item": "Franklin Barbecue beef rib",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 411,
+          "quote": "I mean yeah they're expert barbecuers It's very good",
+          "verbatim": true,
+          "item": "Franklin Barbecue brisket",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 441,
+          "quote": "That's sort of like a Polish sausage with big chunks in it",
+          "verbatim": true,
+          "item": "Franklin Barbecue regular sausage",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 450,
+          "quote": "And that has the extra excitement of jalapeno It's very very meaty and very very oily Pretty bloody good actually",
+          "verbatim": true,
+          "item": "Franklin Barbecue jalapeno cheesy sausage",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 471,
+          "quote": "Yeah I think the ribs my favorite bit",
+          "verbatim": true,
+          "item": "Franklin Barbecue beef rib",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 631,
+          "quote": "That's a lot nicer than it looks cuz let's be honest it looks brown and it's got cold bacon on it But it tastes very mapley and the donut is very doughy Couldn't eat a whole one",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts Bacon Maple Bar",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 676,
+          "quote": "It's very sweet but I suppose pretty good really It tastes chocolate with some eyeballs in it",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts Voodoo Doll (called 'old dirty bastard' by James)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 705,
+          "quote": "That one tastes artificial and not in a bad way but it tastes of It tastes of pink stuff It tastes pink",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts pink frosted sprinkle doughnut",
+          "drinks_consumed_so_far": 8,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 738,
+          "quote": "It tastes the same as the last one but slightly grittier",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts bubblegum doughnut",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 764,
+          "quote": "I don't really like pumpkin I'm going to be honest I find it find it a bit sickly",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts pumpkin-filled doughnut",
+          "drinks_consumed_so_far": 10,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 784,
+          "quote": "That's chocolate and peanut butter So it tastes like a um what are they called peanut butter cup Reese's peanut butter cup",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts chocolate and peanut butter doughnut",
+          "drinks_consumed_so_far": 11,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 821,
+          "quote": "That's the one That's the one The donut cannot be pimped That is a proper donut",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts Raised Glazed",
+          "drinks_consumed_so_far": 12,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 836,
+          "quote": "just dough in a donut Nice",
+          "verbatim": true,
+          "item": "Voodoo Doughnuts Raised Glazed",
+          "drinks_consumed_so_far": 12,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries the 'hottest wings in America'",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=8mfmR8i0fdQ",
+      "date": "2025-10-15",
+      "runtime_seconds": 687,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 140,
+          "quote": "it's got a sort of mild tingle to it",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Mild wing",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 161,
+          "quote": "it's quite nice though",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Mild wing",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 262,
+          "quote": "not very chocolatey",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Medium wing",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 283,
+          "quote": "it's hot but it's not frightening i know it's only medium though",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Medium wing",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 319,
+          "quote": "it has got a bit of a delayed kick on it that one",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Medium wing",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 343,
+          "quote": "it has made my nose run slightly",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Medium wing",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 439,
+          "quote": "i've got a runny nose and I'm crying but apart from that",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Hot wing",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 515,
+          "quote": "definitely a step up",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Burning Love wing",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 529,
+          "quote": "i wouldn't be able to identify it as chicken anymore in a blind tasting it's chicken texture",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Burning Love wing",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 632,
+          "quote": "when you breathe out every time you breathe out it's still coming",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Burning Love wing",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 644,
+          "quote": "and my lips actually are actually flames coming out of them",
+          "verbatim": true,
+          "item": "Mo's Hot Chicken Burning Love wing",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries your cursed sandwiches",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=0Z1pNH8F-gE",
+      "date": "2025-09-24",
+      "runtime_seconds": 975,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 431,
+          "quote": "that's a very nice banana very bananery very fresh",
+          "verbatim": true,
+          "item": "Plain banana",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 728,
+          "quote": "that's pretty good actually for a sandwich all sandwiches are terrible obviously",
+          "verbatim": true,
+          "item": "Marmite and banana sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 744,
+          "quote": "it's not bad is it steve is Steve is here 1999 good work sir",
+          "verbatim": true,
+          "item": "Marmite and banana sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 752,
+          "quote": "it is weird because banana tastes of banana obviously and you know what a banana is and you know what the banana experience is but there's a conflict because Marmite is quite salty so you get salty banana but it's not a ridiculous idea",
+          "verbatim": true,
+          "item": "Marmite and banana sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 841,
+          "quote": "that is fantastic that is a really that is a that is a good sandwich and that's not something I say very often because I think sandwiches are awful",
+          "verbatim": true,
+          "item": "Haggis and steamed tender stem broccoli sandwich",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 881,
+          "quote": "m yeah it does it's It's like a meat and veg you're right it's like It's like food",
+          "verbatim": true,
+          "item": "Haggis and steamed tender stem broccoli sandwich",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 917,
+          "quote": "they're both not just perfectly good they are they are good sandwiches",
+          "verbatim": true,
+          "item": "Marmite and banana sandwich; Haggis and steamed tender stem broccoli sandwich",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 942,
+          "quote": "this is great and this is the winner for me.",
+          "verbatim": true,
+          "item": "Haggis and steamed tender stem broccoli sandwich",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May Rates Energy Drinks",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=pJ8QcEBVg5o",
+      "date": "2025-09-17",
+      "runtime_seconds": 455,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 42,
+          "quote": "It tastes how I imagine cherry aid blended with bo would taste if you could do such a thing",
+          "verbatim": true,
+          "item": "Red Bull (original)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 99,
+          "quote": "Well it's got it's got a nice peachy flavor to it but also it's very sugary And I imagine by the time you got down to about there you'd wish a violent death upon yourself",
+          "verbatim": true,
+          "item": "Reign Storm Clean Energy Peach Nectarine",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 161,
+          "quote": "Oh it's absolutely terrible But it's like it's like dandelion and bock with diesel exhaust",
+          "verbatim": true,
+          "item": "Vimto Energy",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 252,
+          "quote": "That tastes like a really really low quality cupcake or one of those donuts with lots of really brightly colored icing sugar and swirly bits on the top You know they're just absolutely taste of the effluent of a chemical processing plant",
+          "verbatim": true,
+          "item": "Red Bull The Apricot Edition (Apricot-Strawberry)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 341,
+          "quote": "That's the one I'd have if I thought I'm really knackered and I believe that a 1 165 fizzy drink in a can would actually turn my life around which it doesn't That's egg and chips But that one is is I mean it's still not it's not like orange squash light or even ribolite light It still tastes pretty sugary and fizzy but it's not as offensive as the others",
+          "verbatim": true,
+          "item": "Monster Energy Ultra Zero Sugar",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May rates celebrity drinks AGAIN",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=KoH1c_sVodM",
+      "date": "2025-06-25",
+      "runtime_seconds": 699,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 61,
+          "quote": "that's really rather good actually mr johnson that has a um has a has a very alcoholic finish and a slight hint of sweeties it's nice it's very nice actually i like that excellent well done",
+          "verbatim": true,
+          "item": "Teremana Tequila (Dwayne Johnson)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 171,
+          "quote": "that's actually really rather good it's very gentle much like many of mr barlow's songs it goes down very easily that is a very drinkable wine sir",
+          "verbatim": true,
+          "item": "Gary Barlow Organic White Wine",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 261,
+          "quote": "jesus snoop oh god",
+          "verbatim": true,
+          "item": "Still G.I.N. (Snoop Dogg & Dr. Dre)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 324,
+          "quote": "oh wow it tastes oh it almost tastes like um a vanilla ice cream in a nice crunchy cornet but with a hint of tequila that's that's pretty nice actually",
+          "verbatim": true,
+          "item": "Betty Booze Sparkling Tequila with Oak Smoked Lemonade (Blake Lively)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 340,
+          "quote": "yes i think that's that in a garden on a nice crispy summer's evening that would be absolutely delightful",
+          "verbatim": true,
+          "item": "Betty Booze Sparkling Tequila with Oak Smoked Lemonade (Blake Lively)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 503,
+          "quote": "well it's very very light um",
+          "verbatim": true,
+          "item": "BERO Non-Alcoholic Beer (Tom Holland)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 509,
+          "quote": "it tastes like okay i suppose actually tom but it is pointless there's no point in making an alcohol-free beer or an alcohol-free gin or anything like that",
+          "verbatim": true,
+          "item": "BERO Non-Alcoholic Beer (Tom Holland)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 657,
+          "quote": "we can edit around being sick can't we",
+          "verbatim": true,
+          "item": "Diddly Squat Farm Shop Gin in a Tin (Jeremy Clarkson)",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries putting curry in a sandwich",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=H1wmEQIogfo",
+      "date": "2025-03-05",
+      "runtime_seconds": 653,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 546,
+          "quote": "that is delicious M the combination of post-war austerity bread with exotic chicken Tiga Masala from a tin is lifechanging",
+          "verbatim": true,
+          "item": "Marks & Spencer tinned Chicken Tikka Masala sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 571,
+          "quote": "I love it",
+          "verbatim": true,
+          "item": "Marks & Spencer tinned Chicken Tikka Masala sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 571,
+          "quote": "it is and it's hot it's a hot sandwich don't leave it I'll come back for it later",
+          "verbatim": true,
+          "item": "Marks & Spencer tinned Chicken Tikka Masala sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May rates celebrity drinks",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=k_Vr1XpZRbU",
+      "date": "2025-01-08",
+      "runtime_seconds": 795,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 28,
+          "quote": "and it really is first class",
+          "verbatim": true,
+          "item": "James Gin London Drizzle with light tonic water, fruit, and cucumber",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 72,
+          "quote": "nice Citrus notes very fresh",
+          "verbatim": true,
+          "item": "Papa Salt Coastal Gin (Margot Robbie)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 148,
+          "quote": "w h yeah that's quite H here it's quite it's quite heartwarming quite sternum inflaming that's really not bad at all",
+          "verbatim": true,
+          "item": "Dos Hombres Mezcal (Aaron Paul & Bryan Cranston)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 238,
+          "quote": "do you know what for a vodka that's pretty nice I usually find it very boring and meaningless um it's like alcoholic water sometimes but that has flavor that has good character and it does faintly remind me of accepting a roll up behind the bus stop when I was very much younger",
+          "verbatim": true,
+          "item": "Dutch Barn Vodka (Ricky Gervais)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 437,
+          "quote": "oh that's nice it's got some good good strong heat in it immediately at the back of the tongue and in the back of the throat is it feels it feels slightly violated by it but in a nice way yes I could I could sit by a barbecue and have that in the back of a drug oh fact I'm going to finish that one",
+          "verbatim": true,
+          "item": "Four Walls Whiskey (Rob McElhenney, Charlie Day & Glenn Howerton)",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 483,
+          "quote": "oh that is superb it really is cucumber is excellent in it",
+          "verbatim": true,
+          "item": "James Gin London Drizzle with light tonic water, fruit, and cucumber",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 655,
+          "quote": "why do people think that just because they're famous they can make it Jin",
+          "verbatim": true,
+          "item": "The Gardener Gin (Brad Pitt)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 670,
+          "quote": "I don't want Margot Robbie's gin because that's just horrible",
+          "verbatim": true,
+          "item": "Papa Salt Coastal Gin (Margot Robbie)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 678,
+          "quote": "Katherine Jenkins Jin horrible",
+          "verbatim": true,
+          "item": "Cygnet Welsh Dry Gin (Katherine Jenkins)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 678,
+          "quote": "uh Brad Pitt's Jin on the other hand is horrible",
+          "verbatim": true,
+          "item": "The Gardener Gin (Brad Pitt)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 764,
+          "quote": "this on the other hand now I've gone off it I'll have Ricky ja's vodka",
+          "verbatim": true,
+          "item": "Four Walls Whiskey (Rob McElhenney, Charlie Day & Glenn Howerton)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": true
+        }
+      ]
+    },
+    {
+      "title": "James May rates celebrity gins",
+      "channel": "James May’s Planet Gin",
+      "url": "https://www.youtube.com/watch?v=yZ0dzv5VBWA",
+      "date": "2024-06-26",
+      "runtime_seconds": 655,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 111,
+          "quote": "lemony a slightly peppery kick on it",
+          "verbatim": true,
+          "item": "Diddly Squat Farm Gin (Jeremy Clarkson)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 127,
+          "quote": "yeah not bad not as good as mine I will however keep it",
+          "verbatim": true,
+          "item": "Diddly Squat Farm Gin (Jeremy Clarkson)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 259,
+          "quote": "wow that's quite interesting actually it almost tastes it has a very faint cognacy quality to it",
+          "verbatim": true,
+          "item": "Renais Gin (Emma Watson)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 275,
+          "quote": "it it's slightly um musty but I don't mean musty as in an old damp book I mean must as in the trampled grape yeah not bad not as good as mine",
+          "verbatim": true,
+          "item": "Renais Gin (Emma Watson)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 348,
+          "quote": "it slightly shampooey well that's the second time I've beaten Gordon",
+          "verbatim": true,
+          "item": "Ramsay's Gin (Gordon Ramsay)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 358,
+          "quote": "weird",
+          "verbatim": true,
+          "item": "Ramsay's Gin (Gordon Ramsay)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 448,
+          "quote": "bloody hell and on the throat",
+          "verbatim": true,
+          "item": "Oath Gin (Valtteri Bottas)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 464,
+          "quote": "it's it's reminiscent of those slightly sugary and and very licoricey actually I quite like that I'd like one small gin and tonic made with that I wouldn't want it to be a session engine",
+          "verbatim": true,
+          "item": "Oath Gin (Valtteri Bottas)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 486,
+          "quote": "it's quite nice but it's not quite as nice as mine",
+          "verbatim": true,
+          "item": "Oath Gin (Valtteri Bottas)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 586,
+          "quote": "very light very fresh",
+          "verbatim": true,
+          "item": "Great Bustard Gin (Downton Distillery)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 594,
+          "quote": "oh yes that's got breadth and depth",
+          "verbatim": true,
+          "item": "Great Bustard Gin (Downton Distillery)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 606,
+          "quote": "yes excellent",
+          "verbatim": true,
+          "item": "Great Bustard Gin (Downton Distillery)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May drinks some of his favourite cocktails in his bunker",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=1uw2igj0aY0",
+      "date": "2023-05-20",
+      "runtime_seconds": 487,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 87,
+          "quote": "delicious it is fantastic it's really good obviously I would say that but it is",
+          "verbatim": true,
+          "item": "James Gin American Mustard (neat)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 140,
+          "quote": "it's really nice it's genuinely really really nice it's gonna be very dangerous on a hot day it's like adult lemonade as the drinks critics say very drinkable this gin and tonic",
+          "verbatim": true,
+          "item": "James Gin American Mustard G&T (plain tonic)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 185,
+          "quote": "yeah it does Taste of mustard",
+          "verbatim": true,
+          "item": "James Gin American Mustard G&T (plain tonic)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 240,
+          "quote": "oh that is good it is really good",
+          "verbatim": true,
+          "item": "James Gin American Mustard G&T with lemon peel zest",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 314,
+          "quote": "that is rocket fuel bloody hell it is wow yes this is like going to Duke's bar but better",
+          "verbatim": true,
+          "item": "James Gin American Mustard Vesper Martini",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 325,
+          "quote": "and it's got that properly um almost like a slight sense of um you know little Italian biscuit",
+          "verbatim": true,
+          "item": "James Gin American Mustard Vesper Martini",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 333,
+          "quote": "Amaretto thank you yes because it's the slight Sweetness in it and the sweetness but dryness at the same time",
+          "verbatim": true,
+          "item": "James Gin American Mustard Vesper Martini",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 376,
+          "quote": "I mean it tastes slightly dangerous in a nice way but but that is that's a high risk drink is it very tasty though",
+          "verbatim": true,
+          "item": "James Gin American Mustard Vesper Martini",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 434,
+          "quote": "so that's another fantastic way to enjoy your American mustard and that is a dry martini",
+          "verbatim": true,
+          "item": "James Gin American Mustard Dry Martini (thyme liqueur rinse)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 456,
+          "quote": "it's nice it's excellent it's fantastic it's really really good",
+          "verbatim": true,
+          "item": "James Gin American Mustard Dry Martini (thyme liqueur rinse)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": true
+        }
+      ]
+    },
+    {
+      "title": "James May cheese pt.2 - The ultimate showdown",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=PxlU4_CS0ck",
+      "date": "2023-02-12",
+      "runtime_seconds": 868,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 342,
+          "quote": "hmm I don't want the Prejudice this item but I'm gonna say that American Jesus got his work cut out there",
+          "verbatim": true,
+          "item": "Raw Monterey Jack cheese",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 691,
+          "quote": "the mayonnaise does add a nice crisp to the outside though on the other one more of a Char on that",
+          "verbatim": true,
+          "item": "Fried Monterey Jack cheese sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 703,
+          "quote": "I am very fond of you deep down Lucy but I can honestly say that's crap",
+          "verbatim": true,
+          "item": "Fried Monterey Jack cheese sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 710,
+          "quote": "it's cheese but it's not really cheese it's you've rendered it something else so don't worry it won't offend your cheese sensibilities because there's no cheese in it",
+          "verbatim": true,
+          "item": "Fried Monterey Jack cheese sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 753,
+          "quote": "you've even managed to make the cheddar Taste of nothing",
+          "verbatim": true,
+          "item": "Fried British mature cheddar cheese sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 759,
+          "quote": "that's like saying yeah I don't know diarrhea is slightly better than dysentery",
+          "verbatim": true,
+          "item": "Fried British mature cheddar cheese sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 826,
+          "quote": "well if huge Improvement it's unbelievable",
+          "verbatim": true,
+          "item": "Fried Monterey Jack cheese sandwich with American mustard",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May finds the ultimate sausage sandwich",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=Yc-b9K-Ht-w",
+      "date": "2022-11-05",
+      "runtime_seconds": 962,
+      "co_tasting": true,
+      "reactions": []
+    },
+    {
+      "title": "James May tries ALL major fizzy drinks at once",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=-InTbKZqx-M",
+      "date": "2022-06-19",
+      "runtime_seconds": 668,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 292,
+          "quote": "taste of sugar doesn't it it tastes like a very sweet blackcurrant hard-boiled sweet",
+          "verbatim": true,
+          "item": "Mixture of all major fizzy drinks",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 300,
+          "quote": "it tastes like an energy drink",
+          "verbatim": true,
+          "item": "Mixture of all major fizzy drinks",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 364,
+          "quote": "it's not as horrendous as i was expecting",
+          "verbatim": true,
+          "item": "Mixture of all major fizzy drinks",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 442,
+          "quote": "much better",
+          "verbatim": true,
+          "item": "Mixture of all major fizzy drinks + out-of-date instant coffee",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 453,
+          "quote": "in fact if anything it needs a bit more coffee think of like a coffee ice cream",
+          "verbatim": true,
+          "item": "Mixture of all major fizzy drinks + out-of-date instant coffee",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 460,
+          "quote": "lovely",
+          "verbatim": true,
+          "item": "Mixture of all major fizzy drinks + out-of-date instant coffee",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 526,
+          "quote": "i mean i'm getting coffee ice cream",
+          "verbatim": true,
+          "item": "Dr Pepper + out-of-date instant coffee",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 537,
+          "quote": "actually i've actually on the second time i've come around to it",
+          "verbatim": true,
+          "item": "Dr Pepper + out-of-date instant coffee",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 547,
+          "quote": "god that's excellent",
+          "verbatim": true,
+          "item": "Dr Pepper + out-of-date instant coffee",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 570,
+          "quote": "well i'm not a fan of that one am i kidding myself i thought it was quite good",
+          "verbatim": true,
+          "item": "Dr Pepper + out-of-date instant coffee",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 613,
+          "quote": "it's a completely different drink that's not very good is it",
+          "verbatim": true,
+          "item": "Coke + Dr Pepper + Orangina + out-of-date instant coffee",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries Monster Munch for the first time",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=rpxnQpZog0Y",
+      "date": "2021-12-26",
+      "runtime_seconds": 449,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 404,
+          "quote": "that's going to be in my teeth for a week",
+          "verbatim": true,
+          "item": "Monster Munch sandwich (Pickled Onion & Roast Beef on white bread)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 415,
+          "quote": "that should not be inflicted on anybody in the world",
+          "verbatim": true,
+          "item": "Monster Munch sandwich (Pickled Onion & Roast Beef on white bread)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries a bacon, banana & peanut butter sandwich",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=a1kn2W2qqeA",
+      "date": "2021-11-07",
+      "runtime_seconds": 422,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 353,
+          "quote": "i'm weirdly tasting all the ingredients completely separately hmm actually it's quite difficult to taste the bacon yeah there's a lot of peanut butter in there",
+          "verbatim": true,
+          "item": "Bacon, banana, and peanut butter sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 369,
+          "quote": "well i think it's okay i wouldn't it's not horrendous",
+          "verbatim": true,
+          "item": "Bacon, banana, and peanut butter sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 378,
+          "quote": "oh it's not horrid it's it's too much",
+          "verbatim": true,
+          "item": "Bacon, banana, and peanut butter sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries your sandwich suggestions",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=3heSgyr8_cs",
+      "date": "2021-10-19",
+      "runtime_seconds": 640,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 252,
+          "quote": "not particularly",
+          "verbatim": true,
+          "item": "Tomato slice",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 534,
+          "quote": "if that little bit of bell pepper was empty to go by that's going to be quite good",
+          "verbatim": true,
+          "item": "Steamed orange bell pepper",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 556,
+          "quote": "nick dutch etc etc etc two weeks ago i think you might be onto something that is surprisingly it's light it's fresh it's definitely flavoursome and it's not because of the cajun spices if anything i'd now say i didn't put enough of that on it could have had another quarter of a teaspoon",
+          "verbatim": true,
+          "item": "Nick Dutch's sandwich (dairy-free cheese, gluten-free bread with Lurpak spreadable butter, raw spinach, steamed orange bell pepper, tomato slices, Cajun seasoning)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 591,
+          "quote": "i'd go further than that i'd say it's pretty nice",
+          "verbatim": true,
+          "item": "Nick Dutch's sandwich (dairy-free cheese, gluten-free bread with Lurpak spreadable butter, raw spinach, steamed orange bell pepper, tomato slices, Cajun seasoning)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tastes his new gin for the first time",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=f1H9FGX1pno",
+      "date": "2021-07-29",
+      "runtime_seconds": 601,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 160,
+          "quote": "i'm getting lime is it the lime leaf",
+          "verbatim": true,
+          "item": "Red dot gin (sample 1)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 166,
+          "quote": "that because it does taste quite hot",
+          "verbatim": true,
+          "item": "Red dot gin (sample 1)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 173,
+          "quote": "it's slightly oily but yet quite astringent",
+          "verbatim": true,
+          "item": "Red dot gin (sample 1)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 182,
+          "quote": "my initial impression of that one is i'm not getting that much parsnip and i it it's quite medicinal but i quite enjoy that but it's a maybe a little bit too limey or lemony",
+          "verbatim": true,
+          "item": "Red dot gin (sample 1)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 237,
+          "quote": "well that's completely different",
+          "verbatim": true,
+          "item": "Orange dot gin (sample 2)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 247,
+          "quote": "very light the fire in that one is further back in my mouth that's in my throat the first one the fire was on my tongue this one is is back there",
+          "verbatim": true,
+          "item": "Yellow dot gin (sample 3)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 279,
+          "quote": "well but that one i can i'm also getting parsnip in that one",
+          "verbatim": true,
+          "item": "Blue dot gin (sample 4)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 292,
+          "quote": "definitely cardamom though because it yeah because it has that smoky sort of quality smokey but sparkly",
+          "verbatim": true,
+          "item": "Blue dot gin (sample 4)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 298,
+          "quote": "none of these taste like standard conventional gins i have to say they're all interesting and intriguing you wouldn't mistake this for a you know british airways the one you get when you can't go to sleep",
+          "verbatim": true,
+          "item": "Blue dot gin (sample 4) and previous three gin samples",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 313,
+          "quote": "that does taste that's that's i know it's a broad term and it's probably cultural misappropriation but that does have an asian quality to it",
+          "verbatim": true,
+          "item": "Blue dot gin (sample 4)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 383,
+          "quote": "wow",
+          "verbatim": true,
+          "item": "Double dot gin (sample 5)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 388,
+          "quote": "i wouldn't even be sure that that was gin if you gave that it's almost like",
+          "verbatim": true,
+          "item": "Double dot gin (sample 5)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 407,
+          "quote": "at the moment i think it's between it's between those two so that's the red one and the blue one but i would say with double dot getting an honorary mention for being a bit radical",
+          "verbatim": true,
+          "item": "Red dot gin, Blue dot gin, and Double dot gin",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 471,
+          "quote": "i can't make my bloody mind up",
+          "verbatim": true,
+          "item": "Red dot gin and Blue dot gin (neat re-taste)",
+          "drinks_consumed_so_far": 7,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 497,
+          "quote": "i'm going for blue",
+          "verbatim": true,
+          "item": "Blue dot gin with tonic (vs. Red dot gin with tonic)",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 513,
+          "quote": "fantastic we have a winner we have asian parsnip the thing that's interesting about this this is exciting about this is that it does taste like gin but it really isn't conventional",
+          "verbatim": true,
+          "item": "Blue dot gin with tonic (Asian Parsnip Gin)",
+          "drinks_consumed_so_far": 9,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries Rachael's homemade pickle",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=Z1J-OUA1urQ",
+      "date": "2020-11-28",
+      "runtime_seconds": 585,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 222,
+          "quote": "not bad that racial hot",
+          "verbatim": true,
+          "item": "Rachael's homemade May's Chutney (ploughman's-style) on cheddar",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 343,
+          "quote": "it's bloody close but rachel's journey is better than branson bollocks bollocks that's really fantastic",
+          "verbatim": true,
+          "item": "Rachael's homemade Bim's Chutney on cheddar",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 357,
+          "quote": "that's excellent that's got various very very deep and slightly syrupy and almost it almost has a it almost has a sort of brandy or fortified wine quality to it that's very very good",
+          "verbatim": true,
+          "item": "Rachael's homemade Bim's Chutney on cheddar",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 380,
+          "quote": "well i just thought that branston seems slightly thin afterwards",
+          "verbatim": true,
+          "item": "Branston Pickle on cheddar",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 380,
+          "quote": "this this tastes aristocratic almost it's it's dark it's dark and brooding",
+          "verbatim": true,
+          "item": "Rachael's homemade Bim's Chutney on cheddar",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "Has James May made the best sandwich yet? | Crisps VS Chips",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=FbPE8AtkkC8",
+      "date": "2020-10-03",
+      "runtime_seconds": 784,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 224,
+          "quote": "it's great",
+          "verbatim": true,
+          "item": "Walkers salt & vinegar crisp sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 231,
+          "quote": "salty vinegary crispy bready lupaki",
+          "verbatim": true,
+          "item": "Walkers salt & vinegar crisp sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 631,
+          "quote": "that is bloody good you write the crunch and it adds more salt and vinegariness that is fantastic",
+          "verbatim": true,
+          "item": "Combined salt & vinegar crisp and chip shop chip sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 760,
+          "quote": "it is i'm not making this up it's perfect your life will be transformed try it now please try it now",
+          "verbatim": true,
+          "item": "Combined salt & vinegar crisp and chip shop chip sandwich with tomato ketchup",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May tries the worst beans yet: Honey & Mustard",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=myeMvn2zDKw",
+      "date": "2020-04-25",
+      "runtime_seconds": 198,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 171,
+          "quote": "I thought I was going to start sneezing",
+          "verbatim": true,
+          "item": "Honey & Dijon mustard baked beans on toast",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May makes the most disgusting sandwiches yet",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=zVdodVA3qTk",
+      "date": "2019-12-18",
+      "runtime_seconds": 646,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 454,
+          "quote": "that takes a bit like corned beef I'm going to say that's beef",
+          "verbatim": true,
+          "item": "Sainsbury's Beef Paste sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 475,
+          "quote": "that does taste faintly chickeny it also tastes a bit lemony",
+          "verbatim": true,
+          "item": "Sainsbury's Chicken Paste sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": true
+        },
+        {
+          "timestamp_seconds": 495,
+          "quote": "tastes a bit like a chicken and ham pie tasting notes they're not actually as terrible as I was expecting",
+          "verbatim": true,
+          "item": "Princes Chicken & Ham Paste sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 521,
+          "quote": "hmm oh that was lovely",
+          "verbatim": true,
+          "item": "Shippam's Classic Crab Paste sandwich",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 599,
+          "quote": "and they don't taste half as bad as I was expecting",
+          "verbatim": true,
+          "item": "All 4 sandwich pastes (Beef, Chicken, Chicken & Ham, Crab)",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May compares the ultimate egg sandwiches",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=_6Yr7tseOi8",
+      "date": "2019-12-08",
+      "runtime_seconds": 805,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 527,
+          "quote": "mm-hmm",
+          "verbatim": true,
+          "item": "Boiled egg and sandwich spread sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 531,
+          "quote": "it has an undercurrent of something quite dry like I don't know what it is actually maybe it's a caper or something like that",
+          "verbatim": true,
+          "item": "Boiled egg and sandwich spread sandwich",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 557,
+          "quote": "that's the one I'm sorry that that is a clear winner",
+          "verbatim": true,
+          "item": "Boiled egg and salad cream sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 636,
+          "quote": "I'll let you into a secret it is it is worse or less good.",
+          "verbatim": true,
+          "item": "Boiled egg and sandwich spread sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 666,
+          "quote": "yes I think it does it is something like a because it gives it a sort of dry vegetable e sort of thing",
+          "verbatim": true,
+          "item": "Boiled egg and sandwich spread sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 672,
+          "quote": "but I think it tastes very different from that that tastes fresh and acidic is that's a little bit like a crisp a note white wine this is a little bit more heavy I think",
+          "verbatim": true,
+          "item": "Boiled egg and salad cream sandwich vs. boiled egg and sandwich spread sandwich",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 783,
+          "quote": "I'm just going to eat this sandwich because I think it's nice as egg in it - mmm",
+          "verbatim": true,
+          "item": "Boiled egg and salad cream sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "James May finds the ultimate cheese sandwich",
+      "channel": "What Next?",
+      "url": "https://www.youtube.com/watch?v=AFGGDq4JFhc",
+      "date": "2019-11-27",
+      "runtime_seconds": 928,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 414,
+          "quote": "sharp",
+          "verbatim": true,
+          "item": "Cheddar cheese off-cut",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 418,
+          "quote": "mm-hmm.",
+          "verbatim": true,
+          "item": "Cheddar cheese off-cut",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 522,
+          "quote": "mmm good",
+          "verbatim": true,
+          "item": "Red Leicester cheese off-cut",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 807,
+          "quote": "hmm.",
+          "verbatim": true,
+          "item": "Grated cheddar and Branston Pickle sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 813,
+          "quote": "if your mine and Tom sort of age when you're feeling nostalgic for that time you could go and hire a rather shabby smoke belching diesel bus and go on a sort of faux school trip to something like the Victoria and Albert or the Royal Air Force Museum or you could simply make that sandwich but one bite of it in your mouth and you are there because you would have eaten that before the bus even set off",
+          "verbatim": true,
+          "item": "Grated cheddar and Branston Pickle sandwich",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 882,
+          "quote": "I prefer cheddar as well but maybe as the result of absence or some deep in a yearling that I hadn't identified before red Leicester is more evocative",
+          "verbatim": true,
+          "item": "Grated Red Leicester and Branston Pickle sandwich (compared with grated cheddar and Branston Pickle sandwich)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": true
+        }
+      ]
+    },
+    {
+      "title": "James May Japanese Snack Tasting | Our Man In Japan | Prime Video",
+      "channel": "Amazon Prime Video UK & IE",
+      "url": "https://www.youtube.com/watch?v=m3txyXGI6Sg",
+      "date": "2020-01-05",
+      "runtime_seconds": 227,
+      "co_tasting": false,
+      "reactions": [
+        {
+          "timestamp_seconds": 26,
+          "quote": "I'm gonna guess cherries and I'm right they remind me of something thing childhood it might be the plastic cherry on top of one of those Bakewell tart sweet to get",
+          "verbatim": true,
+          "item": "Japanese cherry-flavored snack (unidentified brand)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 42,
+          "quote": "you might want to cut because this is gonna last for about two hours four out of five",
+          "verbatim": true,
+          "item": "Japanese cherry-flavored snack (unidentified brand)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 58,
+          "quote": "if you from the British audience you need cheesy watts it's they taste like that but they're long and thin which is not because I don't think there's any cheese in them",
+          "verbatim": true,
+          "item": "Salted potato stick snacks (initially mistaken for Pocky)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 65,
+          "quote": "five out of five excellent with a very cold hideously overpriced Japanese beer",
+          "verbatim": true,
+          "item": "Salted potato stick snacks (initially mistaken for Pocky)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 71,
+          "quote": "because that one was quite dry I'm gonna have a drink.",
+          "verbatim": true,
+          "item": "Salted potato stick snacks (initially mistaken for Pocky)",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 97,
+          "quote": "that's disgusting that tastes like a cross between Gatorade and the stuff the mouthwash they give you at the dentist when you just had a filling one out of five generously",
+          "verbatim": true,
+          "item": "Japanese marble-stopper soda (unidentified brand)",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 130,
+          "quote": "it is completely devoid of any flavor whatsoever and this is an interesting thing about some Japanese foods some of them to us taste of nothing and the Japanese go what you mean it tastes of nothing our palates are genuinely different but one out of five for packaging and mystery",
+          "verbatim": true,
+          "item": "Unidentified individually wrapped Japanese snack",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 161,
+          "quote": "mm-hmm.",
+          "verbatim": true,
+          "item": "Strawberry panda biscuit (unidentified brand)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 162,
+          "quote": "very very intensely artificial strawberry flavor but quite nice in moderation three and a half out of five",
+          "verbatim": true,
+          "item": "Strawberry panda biscuit (unidentified brand)",
+          "drinks_consumed_so_far": 5,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 179,
+          "quote": "for their slightly vinegary a bit like a gherkin but they are also seaweedy and slightly sweet",
+          "verbatim": true,
+          "item": "Japanese seaweed root snack (unidentified brand)",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 189,
+          "quote": "five out of five definitely six out of five for those I'd share those around seriously so this is the winner and they are delicious",
+          "verbatim": true,
+          "item": "Japanese seaweed root snack (unidentified brand)",
+          "drinks_consumed_so_far": 6,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "Jeremy Clarkson, Richard Hammond & James May Rate Foods From Around The World | Snack Wars",
+      "channel": "LADbible Entertainment",
+      "url": "https://www.youtube.com/watch?v=tTz2QIe3nOg",
+      "date": "2024-09-18",
+      "runtime_seconds": 653,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 552,
+          "quote": "that is a disgusting gy",
+          "verbatim": true,
+          "item": "Gin and tonic",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        }
+      ]
+    },
+    {
+      "title": "🤢 Vom-worthy Delicacies: Gordon Ramsay and James May's Wild Man-Off Taste Test | The F Word",
+      "channel": "The F Word",
+      "url": "https://www.youtube.com/watch?v=2mgwcezTln8",
+      "date": "2023-11-27",
+      "runtime_seconds": 212,
+      "co_tasting": true,
+      "reactions": [
+        {
+          "timestamp_seconds": 4,
+          "quote": "uh very tasty to be honest it's sort of almost a posh fryer",
+          "verbatim": true,
+          "item": "The F Word restaurant starter (bacon, poached egg, bubble and squeak without potato)",
+          "drinks_consumed_so_far": 1,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 48,
+          "quote": "ah it's quite light really it's quite quite light yeah",
+          "verbatim": true,
+          "item": "Laotian snake whiskey",
+          "drinks_consumed_so_far": 2,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 106,
+          "quote": "it's all right actually I was going to say it's a bit stiff but I didn't mean that I rubbery",
+          "verbatim": true,
+          "item": "Bull's penis",
+          "drinks_consumed_so_far": 3,
+          "palate_cleanser_before": false
+        },
+        {
+          "timestamp_seconds": 180,
+          "quote": "bloody hell ah I don't I wouldn't actually recommend that",
+          "verbatim": true,
+          "item": "Icelandic hakarl (rotten shark) with Brennivin",
+          "drinks_consumed_so_far": 4,
+          "palate_cleanser_before": false
+        }
+      ]
+    }
+  ]
+}
