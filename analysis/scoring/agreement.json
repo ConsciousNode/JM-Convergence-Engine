@@ -1,0 +1,29 @@
+{
+ "problems_A": [],
+ "problems_B": [
+  {
+   "id": "B57164",
+   "reason": "Garbled auto-caption ('oh does that it tastes oil') is ambiguous between 'tastes awful' and 'tastes oily'."
+  }
+ ],
+ "n_reactions": 302,
+ "null_A": 86,
+ "null_B": 88,
+ "null_both": 85,
+ "null_one_only": 4,
+ "n_both_numeric": 213,
+ "exact": 0.9248826291079812,
+ "within_1": 1.0,
+ "kappa_linear": 0.9620109240887303,
+ "kappa_quadratic": 0.9878086298302223,
+ "diff_ge_3": [],
+ "dropped_both_null": 85,
+ "code_sha256": "555e7f64fbf47a11dda9d47f15012bedc98c07391338cb6190cfb0eaa2ee52fb",
+ "input_sha256": {
+  "data/reactions.json": "f2f171f28090d05688ef2c76e2354770a2a143a21f0e34cc004de5d08efdf635",
+  "analysis/scoring/scores-A.json": "2eb4421c47a097fcb613e63696c4a63e2ba0f99f2a4191f59819bcb111464d96",
+  "analysis/scoring/scores-B.json": "f7455b4ec8795424340e4dbaada8a39d0b4a2fc52d593775d8f62e03434f6ca3",
+  "analysis/scoring/key-A.json": "d76607908b565b2a8019cf678da5601519973e725e732e9359f20443d0b564fd",
+  "analysis/scoring/key-B.json": "bb9af36616d8e44d9e2c9181ecab555ecf04dc250a9b81bcb31d999413db499b"
+ }
+}
