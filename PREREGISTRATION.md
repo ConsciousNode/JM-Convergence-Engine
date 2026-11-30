@@ -23,9 +23,33 @@ Data collection is **not** successful if:
 
 ---
 
-## Phase 2 — Modeling (TBD after data is in hand)
+## Phase 2 — Modeling
 
-Success criteria for the mathematical modeling phase will be defined here after Phase 1 is complete and the data shape is known. We cannot preregister a model fit before we know the data.
+**Phase 1 completed:** 2026-11-30. 33 videos, 302 reactions, all deliverables present. All success criteria met. Data quality notes document edge cases; contradictions logged without smoothing. Phase 1 verdict: **success.**
+
+---
+
+Now that the data shape is known (302 reactions, integer `drinks_consumed_so_far`, boolean `palate_cleanser_before`, verbatim quotes, `co_tasting` flag), Phase 2 success criteria can be defined.
+
+Phase 2 (mathematical modeling) is successful if:
+
+1. **Sentiment coding is explicit and preregistered.** Before any curve is fit, a coding scheme for reaction valence is committed. The scheme maps verbal reaction to a numeric score. The scheme is defined from first principles — not retrofitted to produce a clean curve.
+
+2. **The function is fit, not chosen.** We do not start with "simulated annealing" or "logistic growth" and check fit. We code the data, plot the trajectory, and let the shape tell us what family of functions to fit.
+
+3. **The g(t) question is answered.** Does `drinks_consumed_so_far` predict final-verdict convergence? We test this. If alcohol is not a significant predictor, we report that. The JM Convergence Engine does not require alcohol to be essential — it requires that we find out.
+
+4. **The fixed point is located.** What is ε*? The attractor value that James May converges toward. This is a number — or a range — derived from the data, not assumed to be "actually not bad."
+
+5. **Divergent cases are reported.** If James May does not converge on some items (genuine disgust that holds, genuine delight that holds), those are not excluded. They inform the basin of attraction.
+
+6. **Deliverables:** `analysis/sentiment-coding.md` (the scheme, committed before scoring begins), `analysis/model-fit.md` (the fitted function, parameters, R², residuals), `analysis/convergence-report.md` (ε*, g(t) effect, basin, divergent cases).
+
+Modeling is **not** successful if:
+- Sentiment coding is defined after looking at the aggregate results
+- A function family is chosen for elegance rather than fit
+- Divergent cases are excluded without documented reason
+- g(t) is assumed essential without being tested
 
 What will not change regardless of what the data shows:
 - We fit the actual function. We do not select a function we prefer and check if the data fits it.
