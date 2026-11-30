@@ -1,0 +1,32 @@
+{
+  "passed_count": 5,
+  "total_count": 5,
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "Test 1: join refuses missing id and altered source_sha256",
+      "passed": true,
+      "details": "Missing-ID rejected (\"Missing id \"A99928\" from scores-A (present in key-A).\"); altered hash rejected (\"SHA256 mismatch for key-A: expected f2f171f28090d05688ef2c76e2354770a2a143a21f0e34cc004de5d08efdf635, got 02f171f28090d05688ef2c76e2354770a2a143a21f0e34cc004de5d08efdf635\")"
+    },
+    {
+      "name": "Test 2: positive control recovers planted c and k inside 95% CIs",
+      "passed": true,
+      "details": "c=2.0827 CI=[1.7547, 3.0000] (true=2); k=0.3529 CI=[0.1525, 0.5293] (true=0.5); T2=Supported"
+    },
+    {
+      "name": "Test 3: negative and shuffle controls fail T1 and T2",
+      "passed": true,
+      "details": "Negative(T1=Contradicted, T2=Not supported); Shuffle(T1=Contradicted, T2=Not supported)"
+    },
+    {
+      "name": "Test 4: determinism (byte-identical results.jsonl across two runs)",
+      "passed": true,
+      "details": "Byte-identical (54363 bytes across 2 independent runs)"
+    },
+    {
+      "name": "Test 5: LOVO never sees held-out video while fitting",
+      "passed": true,
+      "details": "Verified strict isolation across all 25 LOVO folds"
+    }
+  ]
+}

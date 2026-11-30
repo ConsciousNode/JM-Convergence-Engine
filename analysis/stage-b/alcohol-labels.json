@@ -1,0 +1,957 @@
+{
+  "rule_order": [
+    {
+      "label": "no",
+      "rule": "override:non_alcoholic_label",
+      "pattern": "/\\b(non-alcoholic|alcohol-free|0\\.0%)\\b/i"
+    },
+    {
+      "label": "no",
+      "rule": "override:root_beer",
+      "pattern": "/\\broot\\s+beer\\b/i"
+    },
+    {
+      "label": "yes",
+      "rule": "alcohol:spirits_and_wine",
+      "pattern": "/(?:\\b(gin|vodka|whiskey|whisky|tequila|mezcal|wine|brennivin|rum|bourbon|scotch|brandy|liqueur|champagne|prosecco|cider|lager|stout|ipa)\\b|\\bg\\.i\\.n\\.)/i"
+    },
+    {
+      "label": "yes",
+      "rule": "alcohol:cocktails_and_rtd",
+      "pattern": "/\\b(martini|g&t|buzzballz|booze|colada|'rita)\\b/i"
+    },
+    {
+      "label": "no",
+      "rule": "non_alcohol:food_and_snacks",
+      "pattern": "/\\b(sandwich|sandwiches|crisp|crisps|chips|biscuit|doughnuts?|donuts?|cheese|chutney|pickle|sausage|brisket|rib|potato|salad|wing|banana|tomato|pepper|beans|toast|spam|penis|starter|snack|snacks|paste|pastes|walkers|pringles|doritos|quavers|skips|bugles|frazzles|hula\\s+hoops|monster\\s+munch|nik\\s+naks|pom-bear|mccoy's|space\\s+raiders|cheddar|red\\s+leicester|haggis|marmite|bacon|egg)\\b/i"
+    },
+    {
+      "label": "no",
+      "rule": "non_alcohol:soft_and_energy_drinks",
+      "pattern": "/\\b(squash|cordial|ribena|robinsons|energy|soda|fizzy|soft\\s+drinks|lemonade|coffee|coke|dr\\s+pepper|orangina|fanta|sprite|mountain\\s+dew|gatorade|prime\\s+hydration|olipop|huel|yfood|slimfast|power\\s+shake|complete\\s+nutrition|alani\\s+nu|red\\s+bull|vimto|celsius|bum\\s+energy|bloom\\s+sparkling)\\b/i"
+    },
+    {
+      "label": "unknown",
+      "rule": "fallback:unknown",
+      "pattern": "default"
+    }
+  ],
+  "total_distinct_items": 182,
+  "counts": {
+    "yes": 44,
+    "no": 137,
+    "unknown": 1
+  },
+  "items": [
+    {
+      "item": "A&W Root Beer",
+      "alcoholic": "no",
+      "matched_rule": "override:root_beer"
+    },
+    {
+      "item": "Alani Nu Cosmic Stardust",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "All 4 sandwich pastes (Beef, Chicken, Chicken & Ham, Crab)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "All 8 American soft drinks tested",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "American-style baked Spam and beans with Old Bay seasoning",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Apple and Pear Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "BERO Non-Alcoholic Beer (Tom Holland)",
+      "alcoholic": "no",
+      "matched_rule": "override:non_alcoholic_label"
+    },
+    {
+      "item": "BOL Blueberry Power Shake",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Bacon, banana, and peanut butter sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Benny energy drink (auto-caption name)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Betty Booze Sparkling Tequila with Oak Smoked Lemonade (Blake Lively)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Bloom Sparkling Energy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Blue dot gin (sample 4)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Blue dot gin (sample 4) and previous three gin samples",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Blue dot gin with tonic (Asian Parsnip Gin)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Blue dot gin with tonic (vs. Red dot gin with tonic)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Boiled egg and salad cream sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Boiled egg and salad cream sandwich vs. boiled egg and sandwich spread sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Boiled egg and sandwich spread sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Branston Pickle on cheddar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Bugles Southern Style BBQ",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Bull's penis",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Bum Energy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "BuzzBallz Berry Cherry Limeade",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "BuzzBallz Chili Mango",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "BuzzBallz Choc Tease",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "BuzzBallz Lime 'Rita",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "BuzzBallz Lotta Colada",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "BuzzBallz Passion Fruit Martini",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "BuzzBallz Strawberry 'Rita",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:cocktails_and_rtd"
+    },
+    {
+      "item": "C4 Performance Energy / Smart Energy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Celsius Live Fit Fizz-Free Blue Razz Lemonade",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Cheddar cheese off-cut",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Coke + Dr Pepper + Orangina + out-of-date instant coffee",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Combined salt & vinegar crisp and chip shop chip sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Combined salt & vinegar crisp and chip shop chip sandwich with tomato ketchup",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Cygnet Welsh Dry Gin (Katherine Jenkins)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Diddly Squat Farm Gin (Jeremy Clarkson)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Diddly Squat Farm Shop Gin in a Tin (Jeremy Clarkson)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Doritos Flamin' Hot",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Dos Hombres Mezcal (Aaron Paul & Bryan Cranston)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Double dot gin (sample 5)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Dr Pepper + out-of-date instant coffee",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Dutch Barn Vodka (Ricky Gervais)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "EXALT Complete Nutrition Madagascan Vanilla",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Elderflower Cordial",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Fanta Chucky's Punch",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Four Walls Whiskey (Rob McElhenney, Charlie Day & Glenn Howerton)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Franklin Barbecue beef rib",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Franklin Barbecue brisket",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Franklin Barbecue jalapeno cheesy sausage",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Franklin Barbecue potato salad",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Franklin Barbecue regular sausage",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Frazzles Crispy Bacon",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Fried British mature cheddar cheese sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Fried Monterey Jack cheese sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Fried Monterey Jack cheese sandwich with American mustard",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Gary Barlow Organic White Wine",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Gatorade Thirst Quencher Midnight Ice",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Ghost Energy Welch's Grape",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Gin and tonic",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Gin and tonic (palate cleanser)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Gorgie Protein Energy Drink",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Grated Red Leicester and Branston Pickle sandwich (compared with grated cheddar and Branston Pickle sandwich)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Grated cheddar and Branston Pickle sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Great Bustard Gin (Downton Distillery)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Haggis and steamed tender stem broccoli sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Honey & Dijon mustard baked beans on toast",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Huel Ready-to-Drink Chocolate",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Hula Hoops Beef",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Hula Hoops Flavarings",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Icelandic hakarl (rotten shark) with Brennivin",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin American Mustard (neat)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin American Mustard Dry Martini (thyme liqueur rinse)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin American Mustard G&T (plain tonic)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin American Mustard G&T with lemon peel zest",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin American Mustard Vesper Martini",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin London Drizzle (palate cleanser)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "James Gin London Drizzle with light tonic water, fruit, and cucumber",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Japanese cherry-flavored snack (unidentified brand)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Japanese marble-stopper soda (unidentified brand)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Japanese seaweed root snack (unidentified brand)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Juicy Peach and Raspberry Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Kettle Chips Sea Salt & Balsamic Vinegar of Modena",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Laotian snake whiskey",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Lucy's fish finger sandwich (air-fried breaded cod fish fingers, white bread, butter, tomato ketchup, salt and vinegar crisps)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Marks & Spencer tinned Chicken Tikka Masala sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Marmite and banana sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Marmite and banana sandwich; Haggis and steamed tender stem broccoli sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "McCoy's Ridge Cut Cheddar & Onion",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "McCoy's Ridge Cut Ready Salted",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "McCoy's Ridge Cut Salt & Malt Vinegar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Mixture of all major fizzy drinks",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Mixture of all major fizzy drinks + out-of-date instant coffee",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Mo's Hot Chicken Burning Love wing",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Mo's Hot Chicken Hot wing",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Mo's Hot Chicken Medium wing",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Mo's Hot Chicken Mild wing",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Monster Energy Ultra Vice Guava",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Monster Energy Ultra Zero Sugar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Monster Munch Pickled Onion",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Monster Munch Roast Beef",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Monster Munch Sweet & Spicy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Monster Munch sandwich (Pickled Onion & Roast Beef on white bread)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Mountain Dew Baja Blast",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Nick Dutch's sandwich (dairy-free cheese, gluten-free bread with Lurpak spreadable butter, raw spinach, steamed orange bell pepper, tomato slices, Cajun seasoning)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Nik Naks Nice 'N' Spicy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Oath Gin (Valtteri Bottas)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Olipop Banana Cream",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Orange and Pineapple Double Strength Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Orange dot gin (sample 2)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Papa Salt Coastal Gin (Margot Robbie)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Plain banana",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Pom-Bear Original",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Prime Hydration Blue Raspberry",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Princes Chicken & Ham Paste sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Pringles Sour Cream & Onion",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Quavers Cheese",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Rachael's homemade Bim's Chutney on cheddar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Rachael's homemade May's Chutney (ploughman's-style) on cheddar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Ramsay's Gin (Gordon Ramsay)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Raw Monterey Jack cheese",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Red Bull (original)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Red Bull The Apricot Edition (Apricot-Strawberry)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Red Bull The Iced Edition Sugarfree",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Red Leicester cheese off-cut",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Red dot gin (sample 1)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Red dot gin and Blue dot gin (neat re-taste)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Red dot gin, Blue dot gin, and Double dot gin",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Reign Storm Clean Energy Peach Nectarine",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Renais Gin (Emma Watson)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Ribena Blackcurrant Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Rich Blackberry and Blueberry Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Rise/Ryse Protein Prebiotic Energy Drink",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Blackcurrant Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Fruit & Barley Pink Grapefruit",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Lemon Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Mini Passion Fruit and Mango (diluted)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Mini Passion Fruit and Mango (undiluted concentrate)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Orange Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Robinsons Summer Fruits Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Rose's Lime Juice Cordial",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Sainsbury's Beef Paste sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Sainsbury's Chicken Paste sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Salted potato stick snacks (initially mistaken for Pocky)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Shippam's Classic Crab Paste sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Skips Prawn Cocktail",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "SlimFast Ready-to-Drink Strawberry",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Space Raiders Beef Flavour",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Sprite Chill Cherry Lime",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Starbucks Tripleshot Energy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Steamed orange bell pepper",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Still G.I.N. (Snoop Dogg & Dr. Dre)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Strawberry Ribena",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Strawberry panda biscuit (unidentified brand)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Teremana Tequila (Dwayne Johnson)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "The F Word restaurant starter (bacon, poached egg, bubble and squeak without potato)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "The Gardener Gin (Brad Pitt)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Tomato slice",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Unidentified individually wrapped Japanese snack",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Unwell Energy (passion fruit)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Unwell Kiwi Pineapple",
+      "alcoholic": "unknown",
+      "matched_rule": "fallback:unknown"
+    },
+    {
+      "item": "Vimto Energy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "Voodoo Doughnuts Bacon Maple Bar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Voodoo Doughnuts Raised Glazed",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Voodoo Doughnuts Voodoo Doll (called 'old dirty bastard' by James)",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Voodoo Doughnuts bubblegum doughnut",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Voodoo Doughnuts chocolate and peanut butter doughnut",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Voodoo Doughnuts pink frosted sprinkle doughnut",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Voodoo Doughnuts pumpkin-filled doughnut",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers Baked Wotsits Really Cheesy",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers Cheese & Onion",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers French Fries Ready Salted",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers MAX Punchy Paprika",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers Ready Salted",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers Salt & Vinegar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers Sensations Thai Sweet Chilli",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers Squares Salt & Vinegar",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Walkers salt & vinegar crisp sandwich",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    },
+    {
+      "item": "Yellow dot gin (sample 3)",
+      "alcoholic": "yes",
+      "matched_rule": "alcohol:spirits_and_wine"
+    },
+    {
+      "item": "Zingy Lemon and Raspberry Squash",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:soft_and_energy_drinks"
+    },
+    {
+      "item": "yfood Happy Banana",
+      "alcoholic": "no",
+      "matched_rule": "non_alcohol:food_and_snacks"
+    }
+  ]
+}
